@@ -1,231 +1,129 @@
+# Sales Intelligence Dashboard
 
-# 📊 Sales Analytics Dashboard
+Dashboard analisis penjualan interaktif berbasis web yang dibangun menggunakan **Python**, **Pandas**, **Plotly**, dan **Streamlit** untuk memenuhi tugas **Praktikum Big Data – Pertemuan 14 (Visualisasi Informasi Data Raya Interaktif)**.
 
-Dashboard interaktif untuk menganalisis data penjualan menggunakan Python dan Streamlit. Project ini dikembangkan untuk memenuhi kegiatan Praktikum Big Data Pertemuan 14.
-
-Dashboard menyajikan informasi performa penjualan melalui KPI, visualisasi tren, analisis kategori, wilayah, kanal penjualan, serta data transaksi.
-
----
-
-## ✨ Fitur Utama
-
-### 1. Ringkasan Performa
-- Total penjualan.
-- Jumlah transaksi.
-- Jumlah pelanggan unik.
-- Rata-rata nilai transaksi.
-- Total unit terjual.
-- Transaksi dengan nilai tertinggi.
-- Grafik tren penjualan berdasarkan periode.
-
-### 2. Analisis Penjualan
-- Analisis penjualan berdasarkan kategori produk.
-- Analisis penjualan berdasarkan wilayah.
-- Analisis kontribusi kanal penjualan.
-- Analisis 10 produk teratas.
-- Tabel peringkat produk berdasarkan omzet.
-
-### 3. Data Transaksi
-- Menampilkan data transaksi secara interaktif.
-- Pencarian berdasarkan ID transaksi, pelanggan, produk, kategori, wilayah, dan kanal.
-- Filter berdasarkan periode, kategori, wilayah, dan kanal.
-- Ekspor data hasil filter ke format CSV.
-
-### 4. Pengelolaan Dataset
-- Upload dataset dengan format CSV.
-- Membaca dataset dari folder lokal.
-- Validasi kolom dan tipe data.
-- Menghapus data transaksi duplikat berdasarkan ID transaksi.
+**Disusun oleh:** Lusiana Savara (`312410480`)\
+**Program Studi:** Teknik Informatika – Mata Kuliah Big Data
 
 ---
 
-## 🛠️ Teknologi yang Digunakan
+## Fitur Utama
 
-| Teknologi | Kegunaan |
-|---|---|
-| Python | Bahasa pemrograman utama |
-| Streamlit | Framework dashboard interaktif |
-| Pandas | Pengolahan dan analisis data |
-| NumPy | Dukungan komputasi numerik |
-| Plotly | Visualisasi data interaktif |
-| CSS | Kustomisasi tampilan dashboard |
+1. **Top Navigation & 3 Halaman Terstruktur:**
+   * **Overview:** Ringkasan KPI dalam grid 3 kolom, grafik tren pendapatan bulanan, kontribusi kategori, wilayah, kanal penjualan, serta *business insights* otomatis.
+   * **Analytics:** Perbandingan performa kategori, wilayah, dan kanal secara mendalam, dilengkapi *drill-down* produk per kategori dan tabel peringkat (*product ranking*).
+   * **Transactions:** Fitur pencarian transaksi (*transaction ID*, pelanggan, produk, kategori, wilayah), ringkasan hasil pencarian, tabel detail transaksi, dan tombol unduh CSV.
+2. **Filter Interaktif di Sidebar:** Menyaring data secara dinamis berdasarkan rentang tanggal, kategori produk, wilayah, dan kanal penjualan.
+3. **Unggah Dataset Mandiri:** Mendukung unggahan file CSV kustom langsung dari sidebar selama memiliki struktur kolom yang sesuai.
+4. **Tema Hijau Sage & Light Mode Terintegrasi:** Menggunakan konfigurasi resmi `.streamlit/config.toml` dan custom CSS agar kontras teks, input, dan grafik tetap konsisten dan nyaman dibaca.
 
 ---
 
-## 📁 Struktur Project
+## Struktur Proyek
 
 ```text
-sales-analytics/
-│
-├── app.py
-│
-├── requirements.txt
-│
-├── README.md
-│
-└── data/
-    └── transaksi_penjualan.csv
+bigdata_dashboard/
+├── .streamlit/
+│   └── config.toml                # Konfigurasi tema Light & palet Hijau Sage (#426B50)
+├── data/
+│   └── transaksi_penjualan.csv    # Dataset sintetis (500 transaksi tahun 2025)
+├── app.py                         # Kode utama dashboard Streamlit (Sales Intelligence)
+├── generate_data.py               # Skrip pembangkit dataset sintetis CSV
+├── requirements.txt               # Daftar pustaka Python yang dibutuhkan
+└── README.md                      # Dokumentasi proyek
 ```
-
-Keterangan:
-
-- `app.py` : Program utama dashboard.
-- `requirements.txt` : Daftar library yang dibutuhkan.
-- `README.md` : Dokumentasi project.
-- `data/` : Folder penyimpanan dataset transaksi.
 
 ---
 
-## ⚙️ Instalasi dan Persiapan
+## Ringkasan Dataset (`transaksi_penjualan_500.csv`)
 
-### 1. Clone Repository
+Dataset bersifat sintetis untuk keperluan pembelajaran dengan periode **1 Januari 2025 – 31 Desember 2025** (`500` baris transaksi).
+
+| Kolom | Tipe Data | Keterangan |
+| :--- | :--- | :--- |
+| `transaction_id` | `string` | ID unik transaksi (`TRX00001` – `TRX00500`) |
+| `tanggal` | `datetime` | Tanggal transaksi (`YYYY-MM-DD`) |
+| `customer_id` | `string` | ID pelanggan (`C0001` – `C0200`) |
+| `produk` | `string` | Nama produk yang dibeli |
+| `kategori` | `string` | Kelompok produk (*Elektronik, Fashion, Rumah Tangga, Olahraga*) |
+| `wilayah` | `string` | Kota transaksi (*Jakarta, Bandung, Surabaya, Semarang, Yogyakarta*) |
+| `kanal` | `string` | Saluran penjualan (*Website, Mobile App, Marketplace*) |
+| `jumlah` | `integer` | Jumlah unit terjual (1–4 unit) |
+| `harga_satuan` | `integer` | Harga per unit dalam Rupiah (Rp50.000 – Rp2.500.000) |
+| `diskon` | `float` | Persentase diskon (`0.0`, `0.05`, `0.10`, `0.15`) |
+| `total_penjualan` | `float` | Nilai akhir transaksi setelah diskon dalam Rupiah |
+
+---
+
+## Cara Menjalankan Proyek
+
+### 1. Persiapan Lingkungan
+
+Pastikan Python 3.9 atau lebih baru sudah terinstal. Buka terminal di dalam folder `bigdata_dashboard/`, lalu buat dan aktifkan *virtual environment*:
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
+# Membuat virtual environment
+python -m venv .venv
+
+# Aktivasi (Windows)
+.venv\Scripts\activate
+
+# Aktivasi (macOS / Linux)
+source .venv/bin/activate
 ```
 
-Masuk ke folder project:
-
-```bash
-cd sales-analytics
-```
-
-### 2. Buat Virtual Environment (Opsional)
-
-Windows:
-
-```bash
-python -m venv venv
-venv\Scripts\activate
-```
-
-Linux / macOS:
-
-```bash
-python3 -m venv venv
-source venv/bin/activate
-```
-
-### 3. Instalasi Dependencies
+### 2. Instalasi Dependensi
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Persiapkan Dataset
+*(Jika terjadi error SSL/proxy pada jaringan tertentu, gunakan: `pip install --trusted-host pypi.org --trusted-host files.pythonhosted.org -r requirements.txt`)*
 
-Letakkan dataset CSV pada direktori:
+### 3. Menyiapkan Dataset (Opsional)
 
-```text
-data/transaksi_penjualan.csv
+Jika file `data/transaksi_penjualan.csv` belum tersedia atau ingin dibuat ulang:
+
+```bash
+python generate_data.py
 ```
 
-Dashboard juga menyediakan fitur upload CSV secara langsung melalui sidebar.
-
-### 5. Jalankan Dashboard
+### 4. Menjalankan Dashboard
 
 ```bash
 streamlit run app.py
 ```
 
-Setelah dijalankan, aplikasi dapat diakses melalui browser pada alamat:
+Browser akan terbuka otomatis di alamat `http://localhost:8501`. Untuk menghentikan aplikasi, tekan `Ctrl + C` di terminal.
 
-```text
-http://localhost:8501
+---
+
+## Konfigurasi Tema (`.streamlit/config.toml`)
+
+```toml
+[theme]
+base = "light"
+primaryColor = "#426B50"
+backgroundColor = "#F5F7F2"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#203B30"
+font = "sans serif"
 ```
 
 ---
 
-## 📋 Format Dataset
+## Ringkasan Pengujian & KPI Utama (Dataset 500 Transaksi)
 
-Dataset harus memiliki kolom berikut:
-
-| Nama Kolom | Keterangan |
-|---|---|
-| transaction_id | ID transaksi |
-| tanggal | Tanggal transaksi |
-| customer_id | ID pelanggan |
-| produk | Nama produk |
-| kategori | Kategori produk |
-| wilayah | Wilayah penjualan |
-| kanal | Kanal penjualan |
-| jumlah | Jumlah produk terjual |
-| harga_satuan | Harga satuan produk |
-| diskon | Nilai diskon |
-| total_penjualan | Total nilai penjualan |
-
-**Catatan:** Nama kolom harus sesuai dengan format yang digunakan pada program.
+* **Total Revenue:** Rp 1.508.201.880
+* **Total Transactions:** 500
+* **Unique Customers:** 187
+* **Average Transaction:** Rp 3.016.404
+* **Units Sold:** 1.267 unit
+* **Highest Transaction:** Rp 9.950.744 (`TRX00206` – 25 Februari 2025)
+* **Top Performers:** Kategori **Olahraga**, Wilayah **Yogyakarta**, Kanal **Mobile App**, Produk **Raket**.
 
 ---
 
-## 📈 Metode Analisis
+## Catatan Keterbatasan
 
-Dashboard menggunakan pendekatan analisis deskriptif untuk mengolah dan menyajikan informasi dari data transaksi penjualan.
-
-Beberapa indikator yang dihitung:
-
-**Total Penjualan**
-
-```text
-Total Penjualan = Σ Total Penjualan setiap transaksi
-```
-
-**Jumlah Transaksi**
-
-```text
-Jumlah Transaksi = COUNT(DISTINCT transaction_id)
-```
-
-**Pelanggan Unik**
-
-```text
-Pelanggan Unik = COUNT(DISTINCT customer_id)
-```
-
-**Rata-rata Transaksi**
-
-```text
-Rata-rata = Total Penjualan / Jumlah Transaksi
-```
-
-**Unit Terjual**
-
-```text
-Unit Terjual = Σ jumlah produk
-```
-
----
-
-## 🎨 Tampilan Dashboard
-
-Dashboard menggunakan konsep desain Professional Blue & White dengan karakteristik:
-
-- Dominasi warna navy dan biru.
-- Background terang dan bersih.
-- Tipografi dengan kontras tinggi.
-- Kartu KPI yang informatif.
-- Grafik interaktif.
-- Layout responsif dan terstruktur.
-
----
-
-## 🎓 Informasi Project
-
-**Nama Project:** Sales Analytics Dashboard  
-**Mata Kuliah:** Big Data  
-**Kegiatan:** Praktikum Big Data Pertemuan 14  
-**Framework:** Streamlit  
-**Bahasa Pemrograman:** Python  
-
----
-
-## 📌 Catatan
-
-Project ini dikembangkan sebagai media pembelajaran pengolahan, analisis, dan visualisasi data penjualan menggunakan Python.
-
-Hasil analisis bergantung pada kualitas, kelengkapan, dan konsistensi dataset yang digunakan.
-
----
-
-**Sales Analytics Dashboard**  
-*Turning Sales Data into Meaningful Insights.*
+Dataset yang digunakan bersifat sintetis dan tidak memuat data biaya pokok penjualan (HPP), margin keuntungan, stok barang, maupun biaya kampanye promosi, sehingga analisis hanya difokuskan pada indikator pendapatan kotor (*revenue*).
