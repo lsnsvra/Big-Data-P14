@@ -1,0 +1,1001 @@
+transaction_id,tanggal,customer_id,produk,kategori,wilayah,kanal,jumlah,harga_satuan,diskon,total_penjualan
+TRX00094,2025-01-01,C0051,Sepatu,Fashion,Yogyakarta,Website,1,1243104,0.05,1180948.8
+TRX00828,2025-01-01,C0061,Raket,Olahraga,Semarang,Mobile App,3,1101690,0.0,3305070.0
+TRX00748,2025-01-01,C0266,Tas,Fashion,Surabaya,Mobile App,1,2137024,0.15,1816470.4
+TRX00034,2025-01-02,C0254,Bola,Olahraga,Semarang,Website,4,197443,0.0,789772.0
+TRX00976,2025-01-02,C0244,Lampu,Rumah Tangga,Surabaya,Website,1,1825565,0.0,1825565.0
+TRX00977,2025-01-02,C0243,Blender,Rumah Tangga,Jakarta,Marketplace,2,716470,0.1,1289646.0
+TRX00926,2025-01-03,C0214,Jaket,Fashion,Bandung,Marketplace,1,320001,0.05,304000.95
+TRX00668,2025-01-03,C0076,Raket,Olahraga,Jakarta,Mobile App,1,1353306,0.1,1217975.4
+TRX00257,2025-01-03,C0085,Jaket,Fashion,Bandung,Mobile App,2,2434833,0.0,4869666.0
+TRX00475,2025-01-03,C0006,Jaket,Fashion,Yogyakarta,Website,3,903900,0.05,2576115.0
+TRX00467,2025-01-04,C0090,Rak,Rumah Tangga,Jakarta,Marketplace,4,810278,0.05,3079056.4
+TRX00920,2025-01-04,C0167,Kaos,Fashion,Semarang,Website,4,1267933,0.05,4818145.4
+TRX00209,2025-01-04,C0099,Sepatu,Fashion,Yogyakarta,Website,2,862461,0.0,1724922.0
+TRX00729,2025-01-04,C0132,Monitor,Elektronik,Surabaya,Mobile App,4,655108,0.05,2489410.4
+TRX00077,2025-01-05,C0029,Keyboard,Elektronik,Yogyakarta,Mobile App,2,1318506,0.05,2505161.4
+TRX00644,2025-01-05,C0237,Raket,Olahraga,Yogyakarta,Marketplace,1,185370,0.15,157564.5
+TRX00664,2025-01-06,C0288,Tas,Fashion,Bandung,Mobile App,4,875963,0.0,3503852.0
+TRX00043,2025-01-06,C0099,Botol Minum,Olahraga,Semarang,Website,1,986093,0.05,936788.35
+TRX00927,2025-01-07,C0269,Lampu,Rumah Tangga,Bandung,Mobile App,4,700332,0.0,2801328.0
+TRX00111,2025-01-07,C0003,Jaket,Fashion,Surabaya,Marketplace,4,1244682,0.1,4480855.2
+TRX00345,2025-01-07,C0070,Sepatu,Fashion,Bandung,Marketplace,4,983396,0.05,3736904.8
+TRX00557,2025-01-07,C0103,Lampu,Rumah Tangga,Yogyakarta,Website,2,1157268,0.0,2314536.0
+TRX00156,2025-01-07,C0263,Kaos,Fashion,Jakarta,Marketplace,3,661213,0.1,1785275.1
+TRX00308,2025-01-08,C0200,Botol Minum,Olahraga,Jakarta,Marketplace,3,2211088,0.0,6633264.0
+TRX00311,2025-01-08,C0138,Blender,Rumah Tangga,Semarang,Website,2,679085,0.15,1154444.5
+TRX00224,2025-01-09,C0262,Raket,Olahraga,Jakarta,Marketplace,3,894092,0.1,2414048.4
+TRX00887,2025-01-09,C0061,Matras,Olahraga,Yogyakarta,Mobile App,1,403699,0.1,363329.1
+TRX00980,2025-01-09,C0062,Headphone,Elektronik,Jakarta,Website,4,1954611,0.05,7427521.8
+TRX00089,2025-01-10,C0286,Sepatu,Fashion,Bandung,Marketplace,1,623695,0.1,561325.5
+TRX00503,2025-01-10,C0214,Blender,Rumah Tangga,Jakarta,Website,3,1304352,0.15,3326097.6
+TRX00787,2025-01-10,C0034,Lampu,Rumah Tangga,Semarang,Website,3,1337116,0.1,3610213.2
+TRX00899,2025-01-10,C0128,Tas,Fashion,Surabaya,Website,1,604280,0.1,543852.0
+TRX00857,2025-01-10,C0122,Raket,Olahraga,Jakarta,Website,2,544829,0.0,1089658.0
+TRX00599,2025-01-11,C0098,Monitor,Elektronik,Bandung,Marketplace,2,1302137,0.0,2604274.0
+TRX00991,2025-01-11,C0146,Keyboard,Elektronik,Yogyakarta,Mobile App,1,618011,0.15,525309.35
+TRX00749,2025-01-12,C0188,Botol Minum,Olahraga,Bandung,Mobile App,1,1740992,0.05,1653942.4
+TRX00085,2025-01-12,C0224,Kipas,Rumah Tangga,Semarang,Website,3,1467077,0.15,3741046.35
+TRX00996,2025-01-12,C0072,Lampu,Rumah Tangga,Yogyakarta,Mobile App,2,438742,0.15,745861.4
+TRX00621,2025-01-13,C0096,Sepatu,Fashion,Bandung,Website,2,1042144,0.1,1875859.2
+TRX00617,2025-01-13,C0045,Raket,Olahraga,Bandung,Mobile App,2,333006,0.15,566110.2
+TRX00832,2025-01-13,C0271,Sepatu,Fashion,Jakarta,Marketplace,2,2146419,0.1,3863554.2
+TRX00202,2025-01-13,C0046,Kaos,Fashion,Surabaya,Website,2,2311286,0.15,3929186.2
+TRX00588,2025-01-14,C0203,Matras,Olahraga,Surabaya,Website,4,1035257,0.05,3933976.6
+TRX00442,2025-01-14,C0178,Botol Minum,Olahraga,Semarang,Mobile App,4,2140547,0.15,7277859.8
+TRX00856,2025-01-14,C0014,Tas,Fashion,Bandung,Mobile App,3,2035404,0.1,5495590.8
+TRX00176,2025-01-16,C0199,Blender,Rumah Tangga,Jakarta,Marketplace,4,1614718,0.05,6135928.4
+TRX00181,2025-01-16,C0108,Kaos,Fashion,Bandung,Marketplace,2,2416860,0.0,4833720.0
+TRX00173,2025-01-17,C0057,Raket,Olahraga,Jakarta,Marketplace,1,1430346,0.0,1430346.0
+TRX00905,2025-01-18,C0198,Kaos,Fashion,Jakarta,Website,4,160084,0.0,640336.0
+TRX00607,2025-01-18,C0106,Keyboard,Elektronik,Yogyakarta,Website,1,1753820,0.15,1490747.0
+TRX00873,2025-01-18,C0057,Kipas,Rumah Tangga,Yogyakarta,Mobile App,1,869745,0.0,869745.0
+TRX00642,2025-01-18,C0149,Botol Minum,Olahraga,Semarang,Marketplace,4,2319654,0.1,8350754.4
+TRX00806,2025-01-18,C0097,Keyboard,Elektronik,Jakarta,Website,2,1928266,0.0,3856532.0
+TRX00333,2025-01-19,C0173,Jaket,Fashion,Semarang,Mobile App,4,2322158,0.15,7895337.2
+TRX00585,2025-01-19,C0171,Keyboard,Elektronik,Bandung,Mobile App,1,1960332,0.1,1764298.8
+TRX00717,2025-01-20,C0211,Kipas,Rumah Tangga,Surabaya,Marketplace,4,2203548,0.0,8814192.0
+TRX00564,2025-01-20,C0221,Kaos,Fashion,Surabaya,Mobile App,2,494972,0.1,890949.6
+TRX00386,2025-01-21,C0038,Tas,Fashion,Semarang,Website,2,138668,0.15,235735.6
+TRX00680,2025-01-21,C0064,Tas,Fashion,Yogyakarta,Marketplace,1,1057378,0.05,1004509.1
+TRX00417,2025-01-21,C0300,Blender,Rumah Tangga,Surabaya,Marketplace,1,180544,0.05,171516.8
+TRX00304,2025-01-21,C0042,Monitor,Elektronik,Yogyakarta,Website,2,867052,0.05,1647398.8
+TRX00440,2025-01-21,C0053,Headphone,Elektronik,Surabaya,Website,1,2300397,0.0,2300397.0
+TRX00997,2025-01-22,C0269,Bola,Olahraga,Semarang,Website,2,451072,0.0,902144.0
+TRX00319,2025-01-22,C0285,Matras,Olahraga,Yogyakarta,Mobile App,3,1156581,0.0,3469743.0
+TRX00667,2025-01-22,C0193,Matras,Olahraga,Semarang,Mobile App,2,540999,0.1,973798.2
+TRX00932,2025-01-22,C0107,Matras,Olahraga,Surabaya,Marketplace,4,1242755,0.1,4473918.0
+TRX00106,2025-01-22,C0001,Keyboard,Elektronik,Yogyakarta,Website,2,1209771,0.0,2419542.0
+TRX00040,2025-01-22,C0238,Botol Minum,Olahraga,Yogyakarta,Marketplace,3,157450,0.05,448732.5
+TRX00441,2025-01-23,C0032,Keyboard,Elektronik,Bandung,Mobile App,1,1522542,0.1,1370287.8
+TRX00093,2025-01-23,C0053,Mouse,Elektronik,Yogyakarta,Mobile App,3,2382517,0.0,7147551.0
+TRX00138,2025-01-23,C0218,Jaket,Fashion,Yogyakarta,Mobile App,2,1699189,0.15,2888621.3
+TRX00232,2025-01-24,C0293,Bola,Olahraga,Semarang,Mobile App,1,515757,0.1,464181.3
+TRX00966,2025-01-24,C0035,Botol Minum,Olahraga,Semarang,Marketplace,2,1026684,0.0,2053368.0
+TRX00814,2025-01-24,C0083,Tas,Fashion,Jakarta,Marketplace,2,917392,0.0,1834784.0
+TRX00328,2025-01-24,C0227,Raket,Olahraga,Bandung,Website,4,1632460,0.15,5550364.0
+TRX00331,2025-01-24,C0162,Matras,Olahraga,Bandung,Marketplace,4,536275,0.05,2037845.0
+TRX00175,2025-01-25,C0089,Keyboard,Elektronik,Semarang,Marketplace,2,2252575,0.15,3829377.5
+TRX00146,2025-01-25,C0180,Raket,Olahraga,Yogyakarta,Website,2,1046530,0.15,1779101.0
+TRX00756,2025-01-26,C0238,Kipas,Rumah Tangga,Yogyakarta,Website,3,1454962,0.0,4364886.0
+TRX00879,2025-01-26,C0151,Kaos,Fashion,Yogyakarta,Website,3,276179,0.15,704256.45
+TRX00797,2025-01-27,C0271,Jaket,Fashion,Bandung,Marketplace,3,1431710,0.05,4080373.5
+TRX00456,2025-01-28,C0065,Rak,Rumah Tangga,Semarang,Website,4,1344315,0.0,5377260.0
+TRX00766,2025-01-28,C0025,Bola,Olahraga,Bandung,Mobile App,4,712132,0.0,2848528.0
+TRX00760,2025-01-28,C0173,Rak,Rumah Tangga,Semarang,Marketplace,2,1907845,0.15,3243336.5
+TRX00758,2025-01-28,C0180,Botol Minum,Olahraga,Yogyakarta,Mobile App,3,551691,0.0,1655073.0
+TRX00110,2025-01-28,C0078,Kipas,Rumah Tangga,Bandung,Website,2,967559,0.05,1838362.1
+TRX00238,2025-01-28,C0066,Blender,Rumah Tangga,Surabaya,Website,1,2010826,0.0,2010826.0
+TRX00022,2025-01-28,C0108,Keyboard,Elektronik,Semarang,Mobile App,2,159556,0.15,271245.2
+TRX00889,2025-01-28,C0170,Mouse,Elektronik,Semarang,Website,2,1070332,0.1,1926597.6
+TRX00978,2025-01-29,C0270,Lampu,Rumah Tangga,Semarang,Marketplace,4,139743,0.15,475126.2
+TRX00432,2025-01-30,C0135,Matras,Olahraga,Surabaya,Website,4,1528768,0.1,5503564.8
+TRX00443,2025-01-30,C0191,Bola,Olahraga,Semarang,Website,3,1113319,0.05,3172959.15
+TRX00646,2025-01-30,C0267,Matras,Olahraga,Semarang,Marketplace,4,2139319,0.1,7701548.4
+TRX00736,2025-01-30,C0249,Lampu,Rumah Tangga,Bandung,Website,2,2485678,0.0,4971356.0
+TRX00732,2025-01-31,C0260,Raket,Olahraga,Yogyakarta,Website,3,386430,0.1,1043361.0
+TRX00341,2025-01-31,C0084,Keyboard,Elektronik,Jakarta,Website,4,2154683,0.0,8618732.0
+TRX00317,2025-02-01,C0222,Monitor,Elektronik,Jakarta,Website,3,1028836,0.05,2932182.6
+TRX00731,2025-02-01,C0146,Matras,Olahraga,Semarang,Website,3,817610,0.1,2207547.0
+TRX00016,2025-02-02,C0048,Raket,Olahraga,Yogyakarta,Marketplace,4,1893400,0.15,6437560.0
+TRX00463,2025-02-02,C0055,Sepatu,Fashion,Bandung,Marketplace,1,342575,0.0,342575.0
+TRX00898,2025-02-03,C0194,Monitor,Elektronik,Yogyakarta,Marketplace,1,777467,0.15,660846.95
+TRX00115,2025-02-03,C0111,Sepatu,Fashion,Jakarta,Marketplace,3,973875,0.05,2775543.75
+TRX00384,2025-02-04,C0216,Headphone,Elektronik,Jakarta,Website,1,1970444,0.15,1674877.4
+TRX00231,2025-02-04,C0093,Kipas,Rumah Tangga,Jakarta,Marketplace,2,2076395,0.1,3737511.0
+TRX00042,2025-02-04,C0192,Bola,Olahraga,Jakarta,Website,3,779903,0.15,1988752.65
+TRX00972,2025-02-05,C0217,Monitor,Elektronik,Bandung,Marketplace,2,153535,0.05,291716.5
+TRX00603,2025-02-05,C0101,Rak,Rumah Tangga,Bandung,Mobile App,1,827635,0.0,827635.0
+TRX00274,2025-02-05,C0232,Jaket,Fashion,Yogyakarta,Website,3,1129583,0.0,3388749.0
+TRX00433,2025-02-06,C0141,Bola,Olahraga,Yogyakarta,Website,1,452980,0.1,407682.0
+TRX00125,2025-02-07,C0094,Headphone,Elektronik,Jakarta,Website,1,2035296,0.1,1831766.4
+TRX00374,2025-02-07,C0142,Kipas,Rumah Tangga,Semarang,Website,4,526513,0.05,2000749.4
+TRX00684,2025-02-07,C0070,Bola,Olahraga,Semarang,Marketplace,3,2204214,0.1,5951377.8
+TRX00246,2025-02-08,C0223,Blender,Rumah Tangga,Surabaya,Mobile App,1,1974401,0.0,1974401.0
+TRX00946,2025-02-08,C0260,Lampu,Rumah Tangga,Surabaya,Website,2,1922508,0.1,3460514.4
+TRX00533,2025-02-08,C0245,Keyboard,Elektronik,Semarang,Marketplace,1,846883,0.15,719850.55
+TRX00994,2025-02-09,C0026,Botol Minum,Olahraga,Surabaya,Mobile App,3,1502242,0.1,4056053.4
+TRX00495,2025-02-09,C0189,Mouse,Elektronik,Semarang,Mobile App,4,1452222,0.1,5227999.2
+TRX00368,2025-02-10,C0075,Headphone,Elektronik,Jakarta,Marketplace,4,895474,0.05,3402801.2
+TRX00237,2025-02-10,C0111,Jaket,Fashion,Jakarta,Mobile App,1,1393862,0.0,1393862.0
+TRX00406,2025-02-10,C0063,Raket,Olahraga,Surabaya,Mobile App,4,653291,0.1,2351847.6
+TRX00718,2025-02-11,C0011,Kipas,Rumah Tangga,Bandung,Marketplace,3,1520413,0.05,4333177.05
+TRX00129,2025-02-11,C0089,Jaket,Fashion,Bandung,Marketplace,1,1905619,0.0,1905619.0
+TRX00292,2025-02-12,C0254,Monitor,Elektronik,Bandung,Marketplace,4,914645,0.0,3658580.0
+TRX00259,2025-02-12,C0021,Bola,Olahraga,Surabaya,Marketplace,4,1765499,0.1,6355796.4
+TRX00592,2025-02-12,C0207,Jaket,Fashion,Semarang,Mobile App,3,2421488,0.1,6538017.6
+TRX00464,2025-02-12,C0135,Bola,Olahraga,Semarang,Marketplace,4,1497947,0.15,5093019.8
+TRX00707,2025-02-12,C0245,Botol Minum,Olahraga,Surabaya,Website,2,2300618,0.1,4141112.4
+TRX00864,2025-02-13,C0086,Jaket,Fashion,Semarang,Mobile App,2,2103413,0.0,4206826.0
+TRX00624,2025-02-13,C0227,Headphone,Elektronik,Surabaya,Mobile App,3,1395205,0.0,4185615.0
+TRX00355,2025-02-13,C0097,Mouse,Elektronik,Bandung,Marketplace,2,1776199,0.1,3197158.2
+TRX00656,2025-02-13,C0019,Keyboard,Elektronik,Surabaya,Marketplace,1,633117,0.1,569805.3
+TRX00661,2025-02-14,C0264,Botol Minum,Olahraga,Semarang,Marketplace,3,226298,0.0,678894.0
+TRX00436,2025-02-14,C0061,Tas,Fashion,Surabaya,Marketplace,4,1864188,0.05,7083914.4
+TRX00897,2025-02-14,C0206,Mouse,Elektronik,Semarang,Marketplace,3,1922204,0.05,5478281.4
+TRX00925,2025-02-14,C0179,Kipas,Rumah Tangga,Bandung,Marketplace,2,541638,0.05,1029112.2
+TRX00088,2025-02-15,C0035,Bola,Olahraga,Yogyakarta,Mobile App,4,740907,0.0,2963628.0
+TRX00423,2025-02-15,C0012,Bola,Olahraga,Jakarta,Marketplace,4,1189664,0.15,4044857.6
+TRX00084,2025-02-16,C0233,Raket,Olahraga,Jakarta,Mobile App,4,473570,0.0,1894280.0
+TRX00408,2025-02-16,C0148,Rak,Rumah Tangga,Surabaya,Website,1,1976711,0.0,1976711.0
+TRX00501,2025-02-16,C0228,Raket,Olahraga,Yogyakarta,Mobile App,2,1581064,0.15,2687808.8
+TRX00057,2025-02-17,C0089,Blender,Rumah Tangga,Yogyakarta,Website,2,2324399,0.05,4416358.1
+TRX00312,2025-02-18,C0292,Rak,Rumah Tangga,Semarang,Mobile App,1,1352887,0.0,1352887.0
+TRX00847,2025-02-18,C0140,Sepatu,Fashion,Bandung,Website,4,1541341,0.05,5857095.8
+TRX00892,2025-02-18,C0232,Lampu,Rumah Tangga,Surabaya,Marketplace,3,1492627,0.1,4030092.9
+TRX00339,2025-02-18,C0074,Sepatu,Fashion,Yogyakarta,Mobile App,4,637100,0.0,2548400.0
+TRX00567,2025-02-18,C0159,Sepatu,Fashion,Semarang,Mobile App,2,1394385,0.15,2370454.5
+TRX00685,2025-02-19,C0005,Lampu,Rumah Tangga,Semarang,Marketplace,1,2122723,0.15,1804314.55
+TRX00320,2025-02-19,C0095,Kaos,Fashion,Surabaya,Marketplace,4,1742110,0.1,6271596.0
+TRX00865,2025-02-20,C0242,Blender,Rumah Tangga,Surabaya,Mobile App,2,1270985,0.0,2541970.0
+TRX00587,2025-02-20,C0149,Bola,Olahraga,Semarang,Mobile App,3,1167374,0.0,3502122.0
+TRX00412,2025-02-20,C0262,Matras,Olahraga,Surabaya,Website,3,1301775,0.05,3710058.75
+TRX00715,2025-02-21,C0111,Lampu,Rumah Tangga,Yogyakarta,Website,1,1334283,0.05,1267568.85
+TRX00012,2025-02-22,C0280,Bola,Olahraga,Bandung,Website,1,73247,0.05,69584.65
+TRX00990,2025-02-22,C0198,Blender,Rumah Tangga,Surabaya,Mobile App,2,754824,0.15,1283200.8
+TRX00009,2025-02-23,C0106,Botol Minum,Olahraga,Semarang,Mobile App,2,855889,0.05,1626189.1
+TRX00457,2025-02-23,C0138,Raket,Olahraga,Yogyakarta,Marketplace,1,2089096,0.05,1984641.2
+TRX00711,2025-02-23,C0218,Raket,Olahraga,Surabaya,Mobile App,2,185150,0.15,314755.0
+TRX00907,2025-02-24,C0172,Mouse,Elektronik,Yogyakarta,Mobile App,2,1479740,0.0,2959480.0
+TRX00484,2025-02-24,C0091,Matras,Olahraga,Yogyakarta,Marketplace,4,1686091,0.05,6407145.8
+TRX00152,2025-02-24,C0131,Sepatu,Fashion,Bandung,Mobile App,1,1950163,0.15,1657638.55
+TRX00752,2025-02-25,C0155,Raket,Olahraga,Jakarta,Website,4,2251016,0.1,8103657.6
+TRX00801,2025-02-25,C0094,Kaos,Fashion,Yogyakarta,Website,2,456884,0.0,913768.0
+TRX00627,2025-02-25,C0102,Headphone,Elektronik,Yogyakarta,Website,1,256548,0.15,218065.8
+TRX00631,2025-02-27,C0288,Rak,Rumah Tangga,Jakarta,Website,1,2067337,0.15,1757236.45
+TRX00363,2025-02-28,C0247,Botol Minum,Olahraga,Surabaya,Website,2,444341,0.1,799813.8
+TRX00394,2025-02-28,C0183,Headphone,Elektronik,Jakarta,Marketplace,1,2442919,0.1,2198627.1
+TRX00204,2025-03-01,C0222,Blender,Rumah Tangga,Yogyakarta,Website,2,485423,0.1,873761.4
+TRX00214,2025-03-01,C0145,Rak,Rumah Tangga,Yogyakarta,Website,3,2427935,0.15,6191234.25
+TRX00819,2025-03-02,C0054,Lampu,Rumah Tangga,Bandung,Website,4,1211140,0.15,4117876.0
+TRX00546,2025-03-02,C0052,Matras,Olahraga,Jakarta,Website,1,1757542,0.0,1757542.0
+TRX00337,2025-03-02,C0138,Lampu,Rumah Tangga,Bandung,Marketplace,4,554409,0.0,2217636.0
+TRX00986,2025-03-03,C0003,Headphone,Elektronik,Semarang,Website,1,2224749,0.05,2113511.55
+TRX00120,2025-03-03,C0194,Jaket,Fashion,Surabaya,Mobile App,2,437952,0.15,744518.4
+TRX00901,2025-03-03,C0296,Headphone,Elektronik,Surabaya,Marketplace,2,357268,0.0,714536.0
+TRX00474,2025-03-03,C0086,Keyboard,Elektronik,Bandung,Mobile App,2,339220,0.05,644518.0
+TRX00297,2025-03-03,C0256,Blender,Rumah Tangga,Yogyakarta,Marketplace,4,485684,0.1,1748462.4
+TRX00982,2025-03-03,C0102,Monitor,Elektronik,Yogyakarta,Mobile App,3,1387218,0.05,3953571.3
+TRX00541,2025-03-04,C0150,Mouse,Elektronik,Surabaya,Mobile App,2,2325419,0.05,4418296.1
+TRX00014,2025-03-04,C0139,Monitor,Elektronik,Surabaya,Website,4,1554384,0.15,5284905.6
+TRX00421,2025-03-05,C0091,Headphone,Elektronik,Yogyakarta,Mobile App,2,289779,0.1,521602.2
+TRX00300,2025-03-06,C0013,Blender,Rumah Tangga,Yogyakarta,Mobile App,3,1088199,0.0,3264597.0
+TRX00090,2025-03-06,C0146,Headphone,Elektronik,Jakarta,Marketplace,1,575303,0.05,546537.85
+TRX00761,2025-03-06,C0134,Blender,Rumah Tangga,Surabaya,Marketplace,4,2018921,0.0,8075684.0
+TRX00974,2025-03-07,C0021,Jaket,Fashion,Semarang,Marketplace,2,2400760,0.05,4561444.0
+TRX00639,2025-03-07,C0158,Raket,Olahraga,Surabaya,Mobile App,2,689104,0.0,1378208.0
+TRX00963,2025-03-07,C0082,Kaos,Fashion,Bandung,Mobile App,2,304265,0.0,608530.0
+TRX00114,2025-03-09,C0067,Bola,Olahraga,Jakarta,Website,4,708956,0.0,2835824.0
+TRX00380,2025-03-09,C0264,Mouse,Elektronik,Bandung,Website,1,175149,0.15,148876.65
+TRX00102,2025-03-10,C0034,Bola,Olahraga,Yogyakarta,Mobile App,4,1609312,0.15,5471660.8
+TRX00984,2025-03-10,C0045,Botol Minum,Olahraga,Jakarta,Mobile App,4,2154417,0.0,8617668.0
+TRX00950,2025-03-10,C0265,Jaket,Fashion,Bandung,Mobile App,1,1455419,0.15,1237106.15
+TRX00534,2025-03-10,C0299,Raket,Olahraga,Bandung,Marketplace,1,2207280,0.05,2096916.0
+TRX00058,2025-03-10,C0278,Monitor,Elektronik,Yogyakarta,Marketplace,3,456716,0.15,1164625.8
+TRX00811,2025-03-11,C0193,Matras,Olahraga,Semarang,Mobile App,3,2488761,0.15,6346340.55
+TRX00938,2025-03-11,C0166,Blender,Rumah Tangga,Bandung,Mobile App,3,1823462,0.05,5196866.7
+TRX00275,2025-03-11,C0196,Raket,Olahraga,Yogyakarta,Website,1,605655,0.1,545089.5
+TRX00327,2025-03-11,C0211,Headphone,Elektronik,Yogyakarta,Mobile App,3,1790687,0.1,4834854.9
+TRX00953,2025-03-13,C0261,Jaket,Fashion,Surabaya,Website,4,1297486,0.05,4930446.8
+TRX00001,2025-03-13,C0189,Rak,Rumah Tangga,Yogyakarta,Marketplace,3,2279084,0.1,6153526.8
+TRX01000,2025-03-13,C0273,Tas,Fashion,Yogyakarta,Mobile App,3,1709537,0.0,5128611.0
+TRX00287,2025-03-14,C0163,Jaket,Fashion,Bandung,Marketplace,4,343894,0.05,1306797.2
+TRX00186,2025-03-14,C0140,Bola,Olahraga,Surabaya,Mobile App,2,835332,0.1,1503597.6
+TRX00767,2025-03-16,C0142,Keyboard,Elektronik,Bandung,Marketplace,1,2067528,0.05,1964151.6
+TRX00594,2025-03-16,C0299,Kaos,Fashion,Semarang,Website,2,1806963,0.05,3433229.7
+TRX00068,2025-03-16,C0217,Matras,Olahraga,Yogyakarta,Website,2,1974596,0.0,3949192.0
+TRX00589,2025-03-16,C0277,Sepatu,Fashion,Semarang,Website,2,1596933,0.15,2714786.1
+TRX00789,2025-03-16,C0166,Kipas,Rumah Tangga,Yogyakarta,Mobile App,2,1695437,0.15,2882242.9
+TRX00936,2025-03-16,C0237,Matras,Olahraga,Yogyakarta,Mobile App,4,1302930,0.1,4690548.0
+TRX00164,2025-03-17,C0087,Bola,Olahraga,Yogyakarta,Mobile App,1,2056032,0.0,2056032.0
+TRX00072,2025-03-17,C0265,Lampu,Rumah Tangga,Semarang,Mobile App,1,459995,0.0,459995.0
+TRX00385,2025-03-17,C0174,Kipas,Rumah Tangga,Jakarta,Marketplace,4,805111,0.05,3059421.8
+TRX00895,2025-03-17,C0196,Kaos,Fashion,Semarang,Marketplace,4,441670,0.0,1766680.0
+TRX00271,2025-03-18,C0254,Raket,Olahraga,Jakarta,Mobile App,1,2205145,0.05,2094887.75
+TRX00762,2025-03-18,C0146,Kipas,Rumah Tangga,Jakarta,Website,4,1857254,0.05,7057565.2
+TRX00970,2025-03-20,C0002,Keyboard,Elektronik,Jakarta,Marketplace,1,1674224,0.15,1423090.4
+TRX00893,2025-03-21,C0185,Sepatu,Fashion,Yogyakarta,Marketplace,4,398848,0.05,1515622.4
+TRX00220,2025-03-21,C0086,Monitor,Elektronik,Semarang,Website,2,1486536,0.15,2527111.2
+TRX00786,2025-03-21,C0083,Monitor,Elektronik,Bandung,Website,2,2167191,0.15,3684224.7
+TRX00083,2025-03-21,C0213,Bola,Olahraga,Surabaya,Website,3,871052,0.0,2613156.0
+TRX00101,2025-03-22,C0133,Matras,Olahraga,Yogyakarta,Mobile App,2,120390,0.1,216702.0
+TRX00402,2025-03-22,C0268,Keyboard,Elektronik,Surabaya,Marketplace,4,274605,0.05,1043499.0
+TRX00875,2025-03-23,C0077,Sepatu,Fashion,Yogyakarta,Mobile App,4,1781530,0.15,6057202.0
+TRX00178,2025-03-23,C0223,Botol Minum,Olahraga,Semarang,Marketplace,3,1575233,0.1,4253129.1
+TRX00521,2025-03-23,C0219,Kaos,Fashion,Jakarta,Marketplace,2,1947883,0.0,3895766.0
+TRX00608,2025-03-23,C0208,Bola,Olahraga,Jakarta,Marketplace,2,1654243,0.1,2977637.4
+TRX00294,2025-03-24,C0099,Mouse,Elektronik,Yogyakarta,Website,1,2111774,0.1,1900596.6
+TRX00529,2025-03-24,C0138,Bola,Olahraga,Semarang,Website,1,788096,0.15,669881.6
+TRX00401,2025-03-25,C0155,Headphone,Elektronik,Yogyakarta,Mobile App,4,156022,0.1,561679.2
+TRX00933,2025-03-25,C0103,Matras,Olahraga,Yogyakarta,Website,4,2231515,0.0,8926060.0
+TRX00226,2025-03-25,C0208,Matras,Olahraga,Semarang,Mobile App,3,1647690,0.1,4448763.0
+TRX00949,2025-03-25,C0191,Raket,Olahraga,Surabaya,Mobile App,1,1330896,0.1,1197806.4
+TRX00071,2025-03-25,C0217,Lampu,Rumah Tangga,Yogyakarta,Marketplace,1,948320,0.05,900904.0
+TRX00672,2025-03-26,C0214,Sepatu,Fashion,Yogyakarta,Marketplace,3,1829810,0.1,4940487.0
+TRX00900,2025-03-26,C0030,Bola,Olahraga,Yogyakarta,Website,3,2098880,0.05,5981808.0
+TRX00975,2025-03-26,C0273,Kipas,Rumah Tangga,Semarang,Marketplace,2,1034348,0.05,1965261.2
+TRX00741,2025-03-26,C0055,Jaket,Fashion,Surabaya,Marketplace,3,1019752,0.0,3059256.0
+TRX00803,2025-03-26,C0081,Monitor,Elektronik,Jakarta,Website,2,757062,0.15,1287005.4
+TRX00349,2025-03-27,C0177,Tas,Fashion,Jakarta,Mobile App,3,728841,0.0,2186523.0
+TRX00021,2025-03-27,C0284,Bola,Olahraga,Bandung,Mobile App,3,1049238,0.1,2832942.6
+TRX00059,2025-03-27,C0185,Rak,Rumah Tangga,Yogyakarta,Mobile App,3,2214367,0.0,6643101.0
+TRX00793,2025-03-28,C0041,Rak,Rumah Tangga,Surabaya,Marketplace,3,2048053,0.15,5222535.15
+TRX00153,2025-03-28,C0055,Blender,Rumah Tangga,Semarang,Mobile App,4,957425,0.0,3829700.0
+TRX00236,2025-03-28,C0298,Lampu,Rumah Tangga,Semarang,Mobile App,4,69975,0.15,237915.0
+TRX00908,2025-03-28,C0201,Monitor,Elektronik,Jakarta,Website,2,1645350,0.1,2961630.0
+TRX00228,2025-03-28,C0012,Sepatu,Fashion,Yogyakarta,Website,2,982817,0.15,1670788.9
+TRX00505,2025-03-29,C0194,Lampu,Rumah Tangga,Surabaya,Mobile App,4,970114,0.0,3880456.0
+TRX00876,2025-03-29,C0204,Matras,Olahraga,Semarang,Website,3,2185012,0.05,6227284.2
+TRX00763,2025-03-29,C0168,Mouse,Elektronik,Surabaya,Mobile App,1,2443946,0.15,2077354.1
+TRX00002,2025-03-29,C0100,Sepatu,Fashion,Surabaya,Mobile App,3,1620006,0.1,4374016.2
+TRX00721,2025-03-29,C0208,Lampu,Rumah Tangga,Jakarta,Website,2,1841396,0.0,3682792.0
+TRX00486,2025-03-30,C0093,Tas,Fashion,Jakarta,Marketplace,1,440642,0.15,374545.7
+TRX00697,2025-03-30,C0012,Kipas,Rumah Tangga,Jakarta,Mobile App,4,2190321,0.05,8323219.8
+TRX00478,2025-03-30,C0274,Kaos,Fashion,Surabaya,Marketplace,3,1628315,0.0,4884945.0
+TRX00067,2025-03-31,C0115,Kipas,Rumah Tangga,Jakarta,Marketplace,4,1979305,0.0,7917220.0
+TRX00122,2025-03-31,C0142,Bola,Olahraga,Yogyakarta,Mobile App,3,2382811,0.0,7148433.0
+TRX00874,2025-03-31,C0104,Jaket,Fashion,Surabaya,Mobile App,1,75938,0.1,68344.2
+TRX00891,2025-03-31,C0049,Raket,Olahraga,Semarang,Website,2,340477,0.05,646906.3
+TRX00734,2025-03-31,C0181,Botol Minum,Olahraga,Yogyakarta,Website,4,2317357,0.05,8805956.6
+TRX00581,2025-04-01,C0061,Raket,Olahraga,Bandung,Marketplace,1,2057338,0.1,1851604.2
+TRX00291,2025-04-02,C0141,Botol Minum,Olahraga,Semarang,Mobile App,4,57967,0.15,197087.8
+TRX00211,2025-04-02,C0021,Kipas,Rumah Tangga,Yogyakarta,Marketplace,4,1536205,0.15,5223097.0
+TRX00140,2025-04-02,C0287,Bola,Olahraga,Bandung,Website,3,940695,0.05,2680980.75
+TRX00725,2025-04-03,C0173,Bola,Olahraga,Jakarta,Marketplace,2,2487839,0.05,4726894.1
+TRX00602,2025-04-03,C0056,Raket,Olahraga,Semarang,Mobile App,4,402365,0.15,1368041.0
+TRX00622,2025-04-04,C0149,Jaket,Fashion,Jakarta,Marketplace,1,487585,0.1,438826.5
+TRX00671,2025-04-04,C0127,Jaket,Fashion,Jakarta,Website,2,665416,0.05,1264290.4
+TRX00709,2025-04-05,C0278,Headphone,Elektronik,Bandung,Website,2,1671788,0.1,3009218.4
+TRX00044,2025-04-05,C0099,Monitor,Elektronik,Semarang,Website,2,1981760,0.0,3963520.0
+TRX00066,2025-04-05,C0253,Rak,Rumah Tangga,Surabaya,Mobile App,1,2298988,0.15,1954139.8
+TRX00903,2025-04-05,C0262,Monitor,Elektronik,Jakarta,Website,4,1857737,0.05,7059400.6
+TRX00578,2025-04-06,C0163,Mouse,Elektronik,Yogyakarta,Mobile App,2,1477989,0.0,2955978.0
+TRX00233,2025-04-06,C0105,Botol Minum,Olahraga,Semarang,Mobile App,2,351207,0.0,702414.0
+TRX00916,2025-04-06,C0103,Headphone,Elektronik,Semarang,Mobile App,3,509822,0.1,1376519.4
+TRX00666,2025-04-06,C0297,Blender,Rumah Tangga,Surabaya,Website,3,2281946,0.0,6845838.0
+TRX00516,2025-04-07,C0005,Mouse,Elektronik,Jakarta,Mobile App,1,2294747,0.05,2180009.65
+TRX00253,2025-04-08,C0102,Headphone,Elektronik,Semarang,Mobile App,3,771384,0.15,1967029.2
+TRX00740,2025-04-08,C0093,Raket,Olahraga,Bandung,Marketplace,4,521761,0.0,2087044.0
+TRX00037,2025-04-09,C0153,Botol Minum,Olahraga,Yogyakarta,Mobile App,4,1802290,0.05,6848702.0
+TRX00775,2025-04-09,C0069,Tas,Fashion,Yogyakarta,Marketplace,4,1650720,0.1,5942592.0
+TRX00487,2025-04-09,C0113,Botol Minum,Olahraga,Surabaya,Mobile App,2,1590724,0.1,2863303.2
+TRX00785,2025-04-10,C0007,Kipas,Rumah Tangga,Surabaya,Website,3,892672,0.05,2544115.2
+TRX00450,2025-04-11,C0024,Lampu,Rumah Tangga,Semarang,Marketplace,3,717540,0.0,2152620.0
+TRX00678,2025-04-11,C0151,Botol Minum,Olahraga,Bandung,Marketplace,3,2370220,0.15,6044061.0
+TRX00452,2025-04-11,C0028,Rak,Rumah Tangga,Jakarta,Marketplace,2,1951860,0.0,3903720.0
+TRX00172,2025-04-12,C0012,Kipas,Rumah Tangga,Surabaya,Website,4,1708987,0.1,6152353.2
+TRX00471,2025-04-12,C0216,Lampu,Rumah Tangga,Semarang,Website,3,2049920,0.15,5227296.0
+TRX00458,2025-04-12,C0280,Keyboard,Elektronik,Bandung,Mobile App,1,243069,0.0,243069.0
+TRX00256,2025-04-12,C0267,Monitor,Elektronik,Surabaya,Mobile App,3,930112,0.15,2371785.6
+TRX00572,2025-04-14,C0059,Headphone,Elektronik,Jakarta,Website,4,1917829,0.15,6520618.6
+TRX00171,2025-04-14,C0042,Headphone,Elektronik,Jakarta,Marketplace,1,1656872,0.1,1491184.8
+TRX00704,2025-04-14,C0243,Raket,Olahraga,Semarang,Website,4,2021140,0.0,8084560.0
+TRX00461,2025-04-14,C0092,Monitor,Elektronik,Bandung,Marketplace,4,2428907,0.1,8744065.2
+TRX00884,2025-04-15,C0200,Tas,Fashion,Yogyakarta,Marketplace,3,656752,0.15,1674717.6
+TRX00965,2025-04-15,C0259,Lampu,Rumah Tangga,Surabaya,Mobile App,1,996803,0.05,946962.85
+TRX00807,2025-04-16,C0105,Sepatu,Fashion,Semarang,Mobile App,1,1067375,0.15,907268.75
+TRX00883,2025-04-16,C0058,Keyboard,Elektronik,Surabaya,Mobile App,1,1802289,0.1,1622060.1
+TRX00782,2025-04-16,C0070,Kaos,Fashion,Surabaya,Mobile App,3,1980873,0.15,5051226.15
+TRX00262,2025-04-16,C0158,Rak,Rumah Tangga,Bandung,Mobile App,4,474226,0.15,1612368.4
+TRX00839,2025-04-17,C0108,Rak,Rumah Tangga,Jakarta,Website,4,565447,0.1,2035609.2
+TRX00053,2025-04-18,C0005,Monitor,Elektronik,Semarang,Mobile App,4,2035588,0.15,6920999.2
+TRX00508,2025-04-19,C0183,Lampu,Rumah Tangga,Jakarta,Website,4,2172827,0.1,7822177.2
+TRX00396,2025-04-19,C0268,Botol Minum,Olahraga,Yogyakarta,Website,4,1631074,0.15,5545651.6
+TRX00548,2025-04-19,C0035,Headphone,Elektronik,Jakarta,Mobile App,2,705496,0.1,1269892.8
+TRX00973,2025-04-19,C0181,Headphone,Elektronik,Semarang,Website,4,1929573,0.1,6946462.8
+TRX00362,2025-04-19,C0021,Sepatu,Fashion,Yogyakarta,Mobile App,1,1466207,0.1,1319586.3
+TRX00576,2025-04-20,C0269,Monitor,Elektronik,Surabaya,Marketplace,1,2184171,0.05,2074962.45
+TRX00142,2025-04-20,C0182,Keyboard,Elektronik,Jakarta,Website,1,2431412,0.05,2309841.4
+TRX00649,2025-04-21,C0249,Bola,Olahraga,Bandung,Mobile App,4,2139237,0.0,8556948.0
+TRX00103,2025-04-21,C0249,Keyboard,Elektronik,Surabaya,Mobile App,4,2405242,0.1,8658871.2
+TRX00438,2025-04-21,C0290,Matras,Olahraga,Surabaya,Marketplace,1,690473,0.15,586902.05
+TRX00459,2025-04-21,C0102,Monitor,Elektronik,Jakarta,Mobile App,3,2441177,0.0,7323531.0
+TRX00325,2025-04-22,C0013,Kipas,Rumah Tangga,Jakarta,Mobile App,2,2303722,0.0,4607444.0
+TRX00448,2025-04-22,C0056,Lampu,Rumah Tangga,Semarang,Marketplace,1,2238370,0.05,2126451.5
+TRX00550,2025-04-22,C0045,Lampu,Rumah Tangga,Jakarta,Marketplace,4,2379228,0.05,9041066.4
+TRX00765,2025-04-22,C0077,Mouse,Elektronik,Jakarta,Marketplace,2,1953124,0.15,3320310.8
+TRX00983,2025-04-22,C0196,Jaket,Fashion,Jakarta,Website,4,474190,0.05,1801922.0
+TRX00515,2025-04-23,C0012,Tas,Fashion,Yogyakarta,Marketplace,4,873759,0.15,2970780.6
+TRX00027,2025-04-23,C0081,Blender,Rumah Tangga,Surabaya,Website,1,1581266,0.0,1581266.0
+TRX00637,2025-04-23,C0271,Bola,Olahraga,Surabaya,Website,2,2365458,0.1,4257824.4
+TRX00026,2025-04-23,C0052,Botol Minum,Olahraga,Semarang,Mobile App,1,2132263,0.15,1812423.55
+TRX00249,2025-04-24,C0145,Kipas,Rumah Tangga,Bandung,Marketplace,3,1245225,0.05,3548891.25
+TRX00514,2025-04-24,C0272,Monitor,Elektronik,Surabaya,Marketplace,2,2059606,0.15,3501330.2
+TRX00755,2025-04-24,C0111,Keyboard,Elektronik,Jakarta,Marketplace,4,2452110,0.1,8827596.0
+TRX00818,2025-04-24,C0198,Lampu,Rumah Tangga,Yogyakarta,Website,2,1008379,0.1,1815082.2
+TRX00161,2025-04-25,C0209,Rak,Rumah Tangga,Jakarta,Mobile App,1,2053679,0.05,1950995.05
+TRX00281,2025-04-25,C0104,Matras,Olahraga,Yogyakarta,Website,3,1197116,0.15,3052645.8
+TRX00493,2025-04-26,C0109,Tas,Fashion,Yogyakarta,Website,3,975779,0.05,2780970.15
+TRX00222,2025-04-26,C0154,Headphone,Elektronik,Bandung,Mobile App,1,2099949,0.0,2099949.0
+TRX00563,2025-04-26,C0049,Monitor,Elektronik,Yogyakarta,Mobile App,3,1305715,0.15,3329573.25
+TRX00036,2025-04-26,C0075,Botol Minum,Olahraga,Jakarta,Mobile App,4,957317,0.0,3829268.0
+TRX00971,2025-04-27,C0164,Rak,Rumah Tangga,Semarang,Website,4,2427347,0.05,9223918.6
+TRX00290,2025-04-27,C0025,Lampu,Rumah Tangga,Semarang,Website,1,73429,0.0,73429.0
+TRX00082,2025-04-27,C0134,Bola,Olahraga,Bandung,Website,1,1918599,0.05,1822669.05
+TRX00935,2025-04-27,C0184,Rak,Rumah Tangga,Bandung,Mobile App,2,959834,0.1,1727701.2
+TRX00096,2025-04-28,C0259,Raket,Olahraga,Surabaya,Mobile App,2,558153,0.05,1060490.7
+TRX00909,2025-04-28,C0191,Sepatu,Fashion,Bandung,Mobile App,4,597026,0.1,2149293.6
+TRX00843,2025-04-28,C0263,Mouse,Elektronik,Semarang,Website,4,1839639,0.15,6254772.6
+TRX00844,2025-04-28,C0144,Jaket,Fashion,Bandung,Website,1,2121088,0.05,2015033.6
+TRX00722,2025-04-28,C0260,Headphone,Elektronik,Surabaya,Website,1,1266053,0.15,1076145.05
+TRX00335,2025-04-28,C0161,Raket,Olahraga,Jakarta,Mobile App,1,1341210,0.15,1140028.5
+TRX00742,2025-04-29,C0265,Sepatu,Fashion,Bandung,Website,4,418863,0.1,1507906.8
+TRX00206,2025-04-30,C0210,Keyboard,Elektronik,Bandung,Mobile App,2,822800,0.05,1563320.0
+TRX00242,2025-04-30,C0044,Lampu,Rumah Tangga,Semarang,Marketplace,1,1376283,0.0,1376283.0
+TRX00981,2025-04-30,C0170,Keyboard,Elektronik,Yogyakarta,Marketplace,1,1559837,0.1,1403853.3
+TRX00378,2025-04-30,C0164,Raket,Olahraga,Jakarta,Mobile App,4,1979848,0.1,7127452.8
+TRX00267,2025-05-01,C0125,Kaos,Fashion,Bandung,Website,2,571998,0.15,972396.6
+TRX00413,2025-05-02,C0125,Lampu,Rumah Tangga,Yogyakarta,Mobile App,2,832877,0.0,1665754.0
+TRX00405,2025-05-02,C0030,Raket,Olahraga,Semarang,Mobile App,3,2052348,0.0,6157044.0
+TRX00772,2025-05-02,C0070,Headphone,Elektronik,Jakarta,Marketplace,2,1336188,0.0,2672376.0
+TRX00552,2025-05-02,C0138,Keyboard,Elektronik,Semarang,Marketplace,3,1040121,0.05,2964344.85
+TRX00105,2025-05-02,C0051,Lampu,Rumah Tangga,Surabaya,Website,2,2000367,0.0,4000734.0
+TRX00941,2025-05-03,C0176,Sepatu,Fashion,Semarang,Mobile App,3,2223577,0.05,6337194.45
+TRX00861,2025-05-04,C0228,Bola,Olahraga,Bandung,Website,2,1494359,0.1,2689846.2
+TRX00700,2025-05-05,C0280,Rak,Rumah Tangga,Yogyakarta,Mobile App,4,994740,0.15,3382116.0
+TRX00860,2025-05-05,C0267,Bola,Olahraga,Jakarta,Marketplace,2,1893529,0.05,3597705.1
+TRX00028,2025-05-06,C0130,Jaket,Fashion,Yogyakarta,Mobile App,4,1450804,0.0,5803216.0
+TRX00506,2025-05-06,C0081,Mouse,Elektronik,Bandung,Marketplace,2,1164518,0.1,2096132.4
+TRX00415,2025-05-06,C0109,Headphone,Elektronik,Semarang,Website,3,1422236,0.1,3840037.2
+TRX00247,2025-05-06,C0234,Rak,Rumah Tangga,Semarang,Marketplace,4,129141,0.1,464907.6
+TRX00409,2025-05-06,C0294,Tas,Fashion,Yogyakarta,Mobile App,4,67297,0.1,242269.2
+TRX00531,2025-05-07,C0271,Sepatu,Fashion,Semarang,Website,3,1804867,0.0,5414601.0
+TRX00398,2025-05-07,C0082,Jaket,Fashion,Yogyakarta,Marketplace,2,1136787,0.0,2273574.0
+TRX00381,2025-05-07,C0255,Keyboard,Elektronik,Yogyakarta,Mobile App,1,2464165,0.15,2094540.25
+TRX00227,2025-05-07,C0297,Jaket,Fashion,Semarang,Mobile App,3,779497,0.1,2104641.9
+TRX00904,2025-05-07,C0080,Blender,Rumah Tangga,Semarang,Mobile App,1,486442,0.15,413475.7
+TRX00944,2025-05-08,C0007,Blender,Rumah Tangga,Bandung,Marketplace,1,446601,0.1,401940.9
+TRX00323,2025-05-09,C0261,Rak,Rumah Tangga,Surabaya,Website,4,1875977,0.15,6378321.8
+TRX00305,2025-05-09,C0130,Monitor,Elektronik,Semarang,Website,1,2150343,0.0,2150343.0
+TRX00340,2025-05-09,C0280,Tas,Fashion,Jakarta,Mobile App,3,210381,0.1,568028.7
+TRX00056,2025-05-09,C0058,Blender,Rumah Tangga,Bandung,Website,3,233062,0.0,699186.0
+TRX00914,2025-05-09,C0288,Keyboard,Elektronik,Semarang,Website,3,2372018,0.0,7116054.0
+TRX00360,2025-05-09,C0008,Rak,Rumah Tangga,Yogyakarta,Marketplace,1,974133,0.15,828013.05
+TRX00243,2025-05-10,C0293,Blender,Rumah Tangga,Semarang,Mobile App,2,84707,0.05,160943.3
+TRX00825,2025-05-10,C0055,Rak,Rumah Tangga,Bandung,Website,1,2257928,0.0,2257928.0
+TRX00987,2025-05-10,C0246,Lampu,Rumah Tangga,Jakarta,Marketplace,3,216562,0.1,584717.4
+TRX00124,2025-05-10,C0084,Blender,Rumah Tangga,Jakarta,Marketplace,1,2449105,0.15,2081739.25
+TRX00235,2025-05-11,C0237,Blender,Rumah Tangga,Bandung,Website,1,1140805,0.15,969684.25
+TRX00733,2025-05-12,C0030,Rak,Rumah Tangga,Surabaya,Mobile App,4,1127209,0.1,4057952.4
+TRX00940,2025-05-13,C0274,Bola,Olahraga,Yogyakarta,Website,2,1577573,0.1,2839631.4
+TRX00544,2025-05-13,C0202,Keyboard,Elektronik,Semarang,Website,1,1392501,0.15,1183625.85
+TRX00851,2025-05-14,C0192,Raket,Olahraga,Semarang,Mobile App,1,913787,0.05,868097.65
+TRX00208,2025-05-14,C0079,Raket,Olahraga,Surabaya,Marketplace,3,893804,0.0,2681412.0
+TRX00165,2025-05-14,C0219,Kaos,Fashion,Bandung,Website,1,101226,0.1,91103.4
+TRX00999,2025-05-14,C0046,Lampu,Rumah Tangga,Bandung,Mobile App,1,469503,0.0,469503.0
+TRX00764,2025-05-14,C0137,Blender,Rumah Tangga,Yogyakarta,Website,4,1538303,0.1,5537890.8
+TRX00853,2025-05-15,C0069,Raket,Olahraga,Surabaya,Marketplace,1,1097146,0.15,932574.1
+TRX00542,2025-05-15,C0061,Headphone,Elektronik,Surabaya,Mobile App,2,1187411,0.15,2018598.7
+TRX00006,2025-05-15,C0021,Botol Minum,Olahraga,Jakarta,Marketplace,1,2420690,0.1,2178621.0
+TRX00039,2025-05-15,C0195,Bola,Olahraga,Jakarta,Website,4,927844,0.15,3154669.6
+TRX00568,2025-05-16,C0201,Monitor,Elektronik,Bandung,Mobile App,4,2487838,0.0,9951352.0
+TRX00390,2025-05-16,C0093,Headphone,Elektronik,Yogyakarta,Website,2,2438229,0.1,4388812.2
+TRX00746,2025-05-16,C0016,Raket,Olahraga,Yogyakarta,Marketplace,3,2274724,0.0,6824172.0
+TRX00634,2025-05-17,C0184,Botol Minum,Olahraga,Semarang,Marketplace,4,2282791,0.05,8674605.8
+TRX00554,2025-05-17,C0175,Blender,Rumah Tangga,Jakarta,Mobile App,3,434583,0.0,1303749.0
+TRX00194,2025-05-17,C0195,Raket,Olahraga,Jakarta,Mobile App,4,2190794,0.0,8763176.0
+TRX00126,2025-05-17,C0076,Tas,Fashion,Surabaya,Marketplace,2,836667,0.05,1589667.3
+TRX00573,2025-05-18,C0300,Blender,Rumah Tangga,Surabaya,Marketplace,2,248237,0.15,422002.9
+TRX00310,2025-05-19,C0211,Matras,Olahraga,Surabaya,Marketplace,2,191214,0.15,325063.8
+TRX00651,2025-05-21,C0145,Lampu,Rumah Tangga,Jakarta,Mobile App,2,284000,0.05,539600.0
+TRX00372,2025-05-22,C0039,Headphone,Elektronik,Jakarta,Marketplace,2,493316,0.15,838637.2
+TRX00379,2025-05-22,C0203,Monitor,Elektronik,Yogyakarta,Marketplace,4,127175,0.0,508700.0
+TRX00283,2025-05-22,C0292,Botol Minum,Olahraga,Jakarta,Marketplace,2,584003,0.0,1168006.0
+TRX00285,2025-05-23,C0101,Blender,Rumah Tangga,Semarang,Mobile App,2,1968370,0.1,3543066.0
+TRX00255,2025-05-23,C0093,Lampu,Rumah Tangga,Jakarta,Website,2,1126299,0.1,2027338.2
+TRX00050,2025-05-23,C0092,Botol Minum,Olahraga,Bandung,Mobile App,4,1336125,0.05,5077275.0
+TRX00223,2025-05-23,C0106,Blender,Rumah Tangga,Semarang,Website,2,100861,0.05,191635.9
+TRX00694,2025-05-24,C0182,Lampu,Rumah Tangga,Semarang,Mobile App,2,2493445,0.0,4986890.0
+TRX00351,2025-05-24,C0125,Bola,Olahraga,Semarang,Marketplace,2,380817,0.05,723552.3
+TRX00073,2025-05-24,C0069,Rak,Rumah Tangga,Surabaya,Website,3,475523,0.05,1355240.55
+TRX00595,2025-05-24,C0235,Matras,Olahraga,Yogyakarta,Marketplace,4,1775055,0.15,6035187.0
+TRX00074,2025-05-24,C0057,Raket,Olahraga,Yogyakarta,Website,1,1859891,0.1,1673901.9
+TRX00280,2025-05-25,C0136,Kaos,Fashion,Semarang,Marketplace,4,2272134,0.15,7725255.6
+TRX00087,2025-05-25,C0201,Monitor,Elektronik,Jakarta,Website,2,547562,0.1,985611.6
+TRX00163,2025-05-26,C0128,Kaos,Fashion,Yogyakarta,Mobile App,3,2483828,0.05,7078909.8
+TRX00913,2025-05-26,C0057,Monitor,Elektronik,Surabaya,Mobile App,2,1083879,0.0,2167758.0
+TRX00768,2025-05-26,C0241,Lampu,Rumah Tangga,Semarang,Website,4,1574960,0.1,5669856.0
+TRX00574,2025-05-26,C0224,Bola,Olahraga,Jakarta,Mobile App,2,2196674,0.1,3954013.2
+TRX00745,2025-05-27,C0067,Raket,Olahraga,Bandung,Marketplace,1,1396853,0.0,1396853.0
+TRX00524,2025-05-28,C0108,Tas,Fashion,Surabaya,Marketplace,1,1835818,0.05,1744027.1
+TRX00031,2025-05-28,C0252,Raket,Olahraga,Surabaya,Marketplace,1,2198815,0.1,1978933.5
+TRX00148,2025-05-28,C0118,Mouse,Elektronik,Semarang,Marketplace,1,620451,0.0,620451.0
+TRX00143,2025-05-29,C0137,Blender,Rumah Tangga,Bandung,Website,3,1267078,0.15,3231048.9
+TRX00318,2025-05-29,C0126,Blender,Rumah Tangga,Semarang,Marketplace,1,1461220,0.05,1388159.0
+TRX00491,2025-05-29,C0099,Bola,Olahraga,Semarang,Mobile App,3,1810511,0.15,4616803.05
+TRX00117,2025-05-30,C0277,Keyboard,Elektronik,Semarang,Mobile App,1,1364532,0.0,1364532.0
+TRX00551,2025-05-30,C0246,Bola,Olahraga,Jakarta,Mobile App,2,1637819,0.05,3111856.1
+TRX00921,2025-05-30,C0159,Botol Minum,Olahraga,Semarang,Website,3,2100241,0.05,5985686.85
+TRX00822,2025-05-30,C0288,Jaket,Fashion,Jakarta,Website,4,1834292,0.05,6970309.6
+TRX00270,2025-05-30,C0293,Matras,Olahraga,Surabaya,Marketplace,3,1062384,0.0,3187152.0
+TRX00376,2025-05-30,C0083,Botol Minum,Olahraga,Surabaya,Marketplace,2,513001,0.1,923401.8
+TRX00880,2025-05-31,C0123,Bola,Olahraga,Yogyakarta,Marketplace,1,2186300,0.1,1967670.0
+TRX00513,2025-05-31,C0002,Blender,Rumah Tangga,Surabaya,Website,4,892840,0.1,3214224.0
+TRX00757,2025-05-31,C0275,Mouse,Elektronik,Bandung,Marketplace,3,1875706,0.05,5345762.1
+TRX00780,2025-05-31,C0157,Rak,Rumah Tangga,Bandung,Marketplace,3,240271,0.0,720813.0
+TRX00309,2025-06-01,C0017,Lampu,Rumah Tangga,Yogyakarta,Website,4,1650946,0.1,5943405.6
+TRX00268,2025-06-01,C0019,Sepatu,Fashion,Semarang,Marketplace,4,1132660,0.05,4304108.0
+TRX00769,2025-06-02,C0126,Bola,Olahraga,Surabaya,Mobile App,1,437773,0.15,372107.05
+TRX00962,2025-06-02,C0182,Lampu,Rumah Tangga,Yogyakarta,Marketplace,2,1180070,0.05,2242133.0
+TRX00258,2025-06-02,C0012,Tas,Fashion,Yogyakarta,Mobile App,1,1129924,0.05,1073427.8
+TRX00051,2025-06-02,C0186,Raket,Olahraga,Yogyakarta,Mobile App,2,699150,0.1,1258470.0
+TRX00346,2025-06-03,C0142,Botol Minum,Olahraga,Jakarta,Website,3,1337087,0.0,4011261.0
+TRX00364,2025-06-03,C0133,Mouse,Elektronik,Surabaya,Website,4,289968,0.0,1159872.0
+TRX00147,2025-06-03,C0156,Headphone,Elektronik,Bandung,Website,3,2241422,0.05,6388052.7
+TRX00489,2025-06-03,C0116,Bola,Olahraga,Bandung,Marketplace,1,756673,0.05,718839.35
+TRX00370,2025-06-05,C0047,Matras,Olahraga,Jakarta,Website,4,2053426,0.15,6981648.4
+TRX00942,2025-06-05,C0002,Lampu,Rumah Tangga,Yogyakarta,Website,3,368821,0.05,1051139.85
+TRX00629,2025-06-05,C0273,Blender,Rumah Tangga,Surabaya,Mobile App,3,2126775,0.1,5742292.5
+TRX00483,2025-06-05,C0255,Keyboard,Elektronik,Surabaya,Website,1,1085811,0.15,922939.35
+TRX00248,2025-06-06,C0005,Matras,Olahraga,Bandung,Website,3,697296,0.15,1778104.8
+TRX00838,2025-06-06,C0223,Keyboard,Elektronik,Semarang,Mobile App,1,444768,0.05,422529.6
+TRX00466,2025-06-06,C0098,Rak,Rumah Tangga,Bandung,Website,3,226743,0.0,680229.0
+TRX00816,2025-06-07,C0112,Keyboard,Elektronik,Bandung,Marketplace,1,1576369,0.1,1418732.1
+TRX00829,2025-06-07,C0228,Blender,Rumah Tangga,Yogyakarta,Mobile App,2,347542,0.05,660329.8
+TRX00959,2025-06-08,C0014,Matras,Olahraga,Yogyakarta,Website,4,808171,0.05,3071049.8
+TRX00699,2025-06-08,C0057,Mouse,Elektronik,Bandung,Website,4,1311179,0.15,4458008.6
+TRX00179,2025-06-08,C0152,Blender,Rumah Tangga,Surabaya,Website,1,116150,0.05,110342.5
+TRX00135,2025-06-08,C0228,Mouse,Elektronik,Yogyakarta,Marketplace,2,1273520,0.05,2419688.0
+TRX00687,2025-06-08,C0163,Kaos,Fashion,Jakarta,Website,4,650198,0.1,2340712.8
+TRX00201,2025-06-09,C0158,Keyboard,Elektronik,Bandung,Mobile App,3,759662,0.05,2165036.7
+TRX00276,2025-06-09,C0149,Matras,Olahraga,Bandung,Marketplace,4,2420052,0.1,8712187.2
+TRX00314,2025-06-09,C0288,Matras,Olahraga,Semarang,Mobile App,1,1420485,0.0,1420485.0
+TRX00192,2025-06-09,C0227,Blender,Rumah Tangga,Yogyakarta,Website,4,1089504,0.1,3922214.4
+TRX00045,2025-06-10,C0256,Raket,Olahraga,Surabaya,Mobile App,1,191564,0.15,162829.4
+TRX00123,2025-06-10,C0178,Kipas,Rumah Tangga,Bandung,Website,3,1466012,0.1,3958232.4
+TRX00535,2025-06-10,C0016,Keyboard,Elektronik,Bandung,Mobile App,2,1388306,0.05,2637781.4
+TRX00252,2025-06-10,C0169,Tas,Fashion,Jakarta,Website,3,1598229,0.0,4794687.0
+TRX00437,2025-06-11,C0234,Tas,Fashion,Semarang,Mobile App,4,513937,0.0,2055748.0
+TRX00447,2025-06-11,C0100,Headphone,Elektronik,Bandung,Marketplace,3,252346,0.0,757038.0
+TRX00701,2025-06-11,C0128,Jaket,Fashion,Bandung,Mobile App,4,1450465,0.05,5511767.0
+TRX00010,2025-06-11,C0202,Mouse,Elektronik,Semarang,Mobile App,2,2145505,0.15,3647358.5
+TRX00648,2025-06-11,C0247,Blender,Rumah Tangga,Semarang,Website,4,2497316,0.1,8990337.6
+TRX00989,2025-06-11,C0286,Tas,Fashion,Surabaya,Website,4,1885775,0.1,6788790.0
+TRX00427,2025-06-12,C0048,Kipas,Rumah Tangga,Jakarta,Website,3,1281619,0.0,3844857.0
+TRX00657,2025-06-12,C0122,Raket,Olahraga,Semarang,Website,4,797410,0.15,2711194.0
+TRX00778,2025-06-13,C0141,Lampu,Rumah Tangga,Semarang,Website,2,1896780,0.0,3793560.0
+TRX00951,2025-06-13,C0085,Matras,Olahraga,Jakarta,Marketplace,2,2030425,0.15,3451722.5
+TRX00239,2025-06-13,C0287,Mouse,Elektronik,Surabaya,Mobile App,4,2291984,0.15,7792745.6
+TRX00128,2025-06-14,C0005,Tas,Fashion,Surabaya,Marketplace,3,2498157,0.0,7494471.0
+TRX00804,2025-06-14,C0201,Monitor,Elektronik,Yogyakarta,Mobile App,3,1296735,0.0,3890205.0
+TRX00794,2025-06-14,C0187,Kaos,Fashion,Jakarta,Marketplace,2,1360624,0.1,2449123.2
+TRX00454,2025-06-15,C0100,Monitor,Elektronik,Yogyakarta,Marketplace,1,393567,0.0,393567.0
+TRX00650,2025-06-15,C0099,Kaos,Fashion,Yogyakarta,Mobile App,1,317598,0.05,301718.1
+TRX00863,2025-06-16,C0020,Kaos,Fashion,Jakarta,Website,2,592955,0.05,1126614.5
+TRX00995,2025-06-16,C0188,Rak,Rumah Tangga,Jakarta,Website,2,1811201,0.0,3622402.0
+TRX00407,2025-06-16,C0290,Lampu,Rumah Tangga,Semarang,Website,4,378821,0.15,1287991.4
+TRX00553,2025-06-16,C0247,Matras,Olahraga,Surabaya,Mobile App,3,1470827,0.05,4191856.95
+TRX00759,2025-06-17,C0080,Headphone,Elektronik,Yogyakarta,Mobile App,2,2152882,0.1,3875187.6
+TRX00511,2025-06-17,C0193,Blender,Rumah Tangga,Yogyakarta,Marketplace,1,2334408,0.0,2334408.0
+TRX00354,2025-06-17,C0058,Tas,Fashion,Semarang,Mobile App,2,2031019,0.1,3655834.2
+TRX00836,2025-06-17,C0203,Headphone,Elektronik,Yogyakarta,Website,4,466561,0.05,1772931.8
+TRX00540,2025-06-17,C0114,Kipas,Rumah Tangga,Semarang,Marketplace,2,1693707,0.05,3218043.3
+TRX00774,2025-06-17,C0009,Mouse,Elektronik,Yogyakarta,Website,4,867166,0.1,3121797.6
+TRX00827,2025-06-18,C0169,Kipas,Rumah Tangga,Surabaya,Mobile App,2,1985772,0.0,3971544.0
+TRX00048,2025-06-19,C0247,Blender,Rumah Tangga,Bandung,Marketplace,3,548863,0.0,1646589.0
+TRX00052,2025-06-19,C0271,Jaket,Fashion,Surabaya,Website,1,1024165,0.15,870540.25
+TRX00750,2025-06-20,C0134,Matras,Olahraga,Yogyakarta,Marketplace,1,304371,0.1,273933.9
+TRX00738,2025-06-21,C0274,Blender,Rumah Tangga,Surabaya,Marketplace,2,1778782,0.15,3023929.4
+TRX00025,2025-06-21,C0152,Kaos,Fashion,Surabaya,Mobile App,3,278576,0.05,793941.6
+TRX00663,2025-06-22,C0151,Headphone,Elektronik,Yogyakarta,Mobile App,2,269707,0.1,485472.6
+TRX00301,2025-06-22,C0160,Kaos,Fashion,Semarang,Website,1,1286180,0.05,1221871.0
+TRX00377,2025-06-22,C0206,Sepatu,Fashion,Jakarta,Marketplace,4,991768,0.15,3372011.2
+TRX00485,2025-06-22,C0010,Headphone,Elektronik,Semarang,Website,4,1859858,0.0,7439432.0
+TRX00795,2025-06-24,C0099,Bola,Olahraga,Semarang,Mobile App,3,2030639,0.15,5178129.45
+TRX00555,2025-06-24,C0141,Mouse,Elektronik,Jakarta,Mobile App,2,1199122,0.15,2038507.4
+TRX00698,2025-06-25,C0276,Keyboard,Elektronik,Semarang,Mobile App,1,2386607,0.05,2267276.65
+TRX00069,2025-06-26,C0099,Monitor,Elektronik,Semarang,Mobile App,4,741095,0.1,2667942.0
+TRX00547,2025-06-26,C0295,Blender,Rumah Tangga,Jakarta,Website,4,1016020,0.05,3860876.0
+TRX00842,2025-06-26,C0184,Keyboard,Elektronik,Surabaya,Marketplace,1,1784635,0.15,1516939.75
+TRX00356,2025-06-27,C0197,Sepatu,Fashion,Surabaya,Marketplace,3,2326787,0.0,6980361.0
+TRX00064,2025-06-27,C0163,Botol Minum,Olahraga,Semarang,Website,4,771747,0.15,2623939.8
+TRX00132,2025-06-28,C0042,Blender,Rumah Tangga,Semarang,Marketplace,3,1677781,0.1,4530008.7
+TRX00854,2025-06-30,C0293,Raket,Olahraga,Jakarta,Marketplace,1,2028745,0.1,1825870.5
+TRX00943,2025-06-30,C0231,Raket,Olahraga,Yogyakarta,Website,3,2235028,0.15,5699321.4
+TRX00343,2025-07-01,C0106,Matras,Olahraga,Jakarta,Website,2,2295239,0.15,3901906.3
+TRX00315,2025-07-02,C0153,Blender,Rumah Tangga,Surabaya,Mobile App,1,1668702,0.15,1418396.7
+TRX00593,2025-07-03,C0090,Matras,Olahraga,Yogyakarta,Website,3,293877,0.15,749386.35
+TRX00790,2025-07-03,C0222,Blender,Rumah Tangga,Surabaya,Marketplace,1,1213951,0.05,1153253.45
+TRX00104,2025-07-03,C0281,Botol Minum,Olahraga,Surabaya,Marketplace,4,1681107,0.15,5715763.8
+TRX00344,2025-07-03,C0107,Tas,Fashion,Semarang,Mobile App,1,616088,0.15,523674.8
+TRX00029,2025-07-03,C0123,Matras,Olahraga,Jakarta,Marketplace,3,1169043,0.1,3156416.1
+TRX00086,2025-07-05,C0178,Matras,Olahraga,Semarang,Website,2,1613299,0.15,2742608.3
+TRX00632,2025-07-05,C0252,Raket,Olahraga,Surabaya,Mobile App,2,470539,0.1,846970.2
+TRX00871,2025-07-05,C0218,Bola,Olahraga,Semarang,Website,3,484352,0.05,1380403.2
+TRX00955,2025-07-05,C0174,Jaket,Fashion,Jakarta,Marketplace,2,2190314,0.05,4161596.6
+TRX00739,2025-07-05,C0095,Blender,Rumah Tangga,Bandung,Marketplace,2,1780283,0.0,3560566.0
+TRX00820,2025-07-06,C0023,Matras,Olahraga,Semarang,Website,3,2251279,0.0,6753837.0
+TRX00579,2025-07-06,C0232,Tas,Fashion,Yogyakarta,Marketplace,4,1226792,0.05,4661809.6
+TRX00168,2025-07-06,C0295,Raket,Olahraga,Surabaya,Mobile App,4,926031,0.0,3704124.0
+TRX00539,2025-07-06,C0258,Kaos,Fashion,Yogyakarta,Mobile App,2,1971672,0.15,3351842.4
+TRX00157,2025-07-07,C0082,Mouse,Elektronik,Bandung,Website,4,2057954,0.0,8231816.0
+TRX00200,2025-07-07,C0007,Tas,Fashion,Yogyakarta,Marketplace,3,1971214,0.05,5617959.9
+TRX00611,2025-07-07,C0270,Headphone,Elektronik,Semarang,Marketplace,3,1693909,0.0,5081727.0
+TRX00273,2025-07-07,C0019,Headphone,Elektronik,Semarang,Mobile App,3,892186,0.15,2275074.3
+TRX00620,2025-07-08,C0272,Lampu,Rumah Tangga,Bandung,Mobile App,4,2107712,0.0,8430848.0
+TRX00321,2025-07-08,C0184,Botol Minum,Olahraga,Surabaya,Marketplace,2,1680668,0.1,3025202.4
+TRX00730,2025-07-08,C0291,Tas,Fashion,Yogyakarta,Marketplace,2,2211117,0.0,4422234.0
+TRX00070,2025-07-09,C0224,Mouse,Elektronik,Yogyakarta,Website,4,2050991,0.1,7383567.6
+TRX00166,2025-07-09,C0122,Headphone,Elektronik,Bandung,Mobile App,2,2483478,0.0,4966956.0
+TRX00626,2025-07-09,C0139,Bola,Olahraga,Surabaya,Marketplace,4,1850298,0.05,7031132.4
+TRX00830,2025-07-10,C0170,Bola,Olahraga,Surabaya,Website,2,978864,0.1,1761955.2
+TRX00434,2025-07-10,C0104,Lampu,Rumah Tangga,Jakarta,Mobile App,3,987635,0.05,2814759.75
+TRX00612,2025-07-10,C0120,Bola,Olahraga,Semarang,Website,4,1732252,0.1,6236107.2
+TRX00783,2025-07-11,C0214,Blender,Rumah Tangga,Surabaya,Marketplace,2,2310554,0.15,3927941.8
+TRX00605,2025-07-11,C0266,Kipas,Rumah Tangga,Surabaya,Mobile App,4,184445,0.05,700891.0
+TRX00352,2025-07-11,C0243,Matras,Olahraga,Jakarta,Marketplace,2,2217354,0.1,3991237.2
+TRX00948,2025-07-12,C0099,Raket,Olahraga,Surabaya,Marketplace,2,1292222,0.1,2325999.6
+TRX00562,2025-07-13,C0224,Kaos,Fashion,Semarang,Marketplace,4,1797378,0.15,6111085.2
+TRX00151,2025-07-13,C0113,Keyboard,Elektronik,Bandung,Mobile App,3,874690,0.05,2492866.5
+TRX00712,2025-07-13,C0008,Lampu,Rumah Tangga,Yogyakarta,Marketplace,1,393150,0.0,393150.0
+TRX00388,2025-07-13,C0162,Bola,Olahraga,Surabaya,Marketplace,2,320914,0.15,545553.8
+TRX00894,2025-07-14,C0214,Rak,Rumah Tangga,Jakarta,Mobile App,4,1769759,0.05,6725084.2
+TRX00693,2025-07-14,C0012,Rak,Rumah Tangga,Surabaya,Mobile App,3,2188929,0.1,5910108.3
+TRX00158,2025-07-14,C0119,Lampu,Rumah Tangga,Semarang,Website,3,137955,0.05,393171.75
+TRX00703,2025-07-14,C0151,Bola,Olahraga,Yogyakarta,Marketplace,2,1029091,0.05,1955272.9
+TRX00414,2025-07-15,C0274,Bola,Olahraga,Semarang,Website,3,1654642,0.05,4715729.7
+TRX00924,2025-07-15,C0297,Blender,Rumah Tangga,Surabaya,Marketplace,2,1767355,0.0,3534710.0
+TRX00912,2025-07-16,C0158,Botol Minum,Olahraga,Semarang,Website,4,980220,0.05,3724836.0
+TRX00336,2025-07-17,C0047,Botol Minum,Olahraga,Semarang,Marketplace,3,2177599,0.1,5879517.3
+TRX00187,2025-07-17,C0295,Headphone,Elektronik,Surabaya,Mobile App,3,881460,0.15,2247723.0
+TRX00813,2025-07-17,C0128,Matras,Olahraga,Semarang,Marketplace,4,1679618,0.1,6046624.8
+TRX00215,2025-07-18,C0181,Raket,Olahraga,Semarang,Mobile App,2,2492266,0.05,4735305.4
+TRX00779,2025-07-18,C0130,Tas,Fashion,Semarang,Marketplace,1,1028935,0.15,874594.75
+TRX00956,2025-07-19,C0248,Botol Minum,Olahraga,Semarang,Mobile App,2,523919,0.0,1047838.0
+TRX00919,2025-07-20,C0200,Matras,Olahraga,Surabaya,Marketplace,2,2425163,0.1,4365293.4
+TRX00451,2025-07-20,C0021,Monitor,Elektronik,Semarang,Marketplace,1,1733886,0.05,1647191.7
+TRX00669,2025-07-21,C0083,Mouse,Elektronik,Yogyakarta,Marketplace,1,278584,0.1,250725.6
+TRX00329,2025-07-21,C0038,Kaos,Fashion,Semarang,Website,3,1362743,0.0,4088229.0
+TRX00665,2025-07-21,C0212,Rak,Rumah Tangga,Surabaya,Marketplace,1,1869231,0.0,1869231.0
+TRX00502,2025-07-21,C0032,Monitor,Elektronik,Surabaya,Mobile App,3,1470858,0.1,3971316.6
+TRX00160,2025-07-21,C0158,Matras,Olahraga,Surabaya,Mobile App,4,2033851,0.0,8135404.0
+TRX00520,2025-07-21,C0017,Kaos,Fashion,Bandung,Mobile App,2,564265,0.0,1128530.0
+TRX00833,2025-07-22,C0074,Matras,Olahraga,Jakarta,Website,3,98639,0.05,281121.15
+TRX00425,2025-07-22,C0192,Lampu,Rumah Tangga,Jakarta,Marketplace,4,959245,0.1,3453282.0
+TRX00947,2025-07-22,C0021,Raket,Olahraga,Bandung,Marketplace,2,1039280,0.05,1974632.0
+TRX00985,2025-07-23,C0029,Bola,Olahraga,Surabaya,Mobile App,2,1119634,0.05,2127304.6
+TRX00008,2025-07-25,C0081,Bola,Olahraga,Semarang,Mobile App,3,853591,0.1,2304695.7
+TRX00565,2025-07-25,C0040,Mouse,Elektronik,Surabaya,Marketplace,3,1702562,0.05,4852301.7
+TRX00821,2025-07-25,C0078,Rak,Rumah Tangga,Surabaya,Mobile App,2,2138097,0.0,4276194.0
+TRX00216,2025-07-25,C0273,Rak,Rumah Tangga,Semarang,Website,1,836958,0.05,795110.1
+TRX00702,2025-07-25,C0127,Matras,Olahraga,Yogyakarta,Website,4,1092092,0.05,4149949.6
+TRX00614,2025-07-25,C0032,Raket,Olahraga,Surabaya,Mobile App,1,375437,0.05,356665.15
+TRX00558,2025-07-26,C0029,Keyboard,Elektronik,Yogyakarta,Marketplace,1,1745994,0.1,1571394.6
+TRX00896,2025-07-26,C0151,Sepatu,Fashion,Semarang,Website,1,1101893,0.15,936609.05
+TRX00817,2025-07-26,C0110,Kaos,Fashion,Surabaya,Marketplace,2,804981,0.1,1448965.8
+TRX00696,2025-07-27,C0237,Jaket,Fashion,Jakarta,Mobile App,1,494718,0.05,469982.1
+TRX00038,2025-07-27,C0169,Matras,Olahraga,Semarang,Website,2,1176081,0.1,2116945.8
+TRX00429,2025-07-27,C0114,Headphone,Elektronik,Yogyakarta,Mobile App,3,231948,0.1,626259.6
+TRX00831,2025-07-28,C0187,Raket,Olahraga,Bandung,Mobile App,3,2291085,0.15,5842266.75
+TRX00326,2025-07-28,C0014,Jaket,Fashion,Jakarta,Mobile App,2,566409,0.15,962895.3
+TRX00569,2025-07-28,C0211,Monitor,Elektronik,Semarang,Website,4,1199734,0.05,4558989.2
+TRX00633,2025-07-29,C0296,Botol Minum,Olahraga,Jakarta,Marketplace,4,1833802,0.0,7335208.0
+TRX00872,2025-07-29,C0229,Lampu,Rumah Tangga,Surabaya,Mobile App,2,262803,0.1,473045.4
+TRX00365,2025-07-30,C0060,Bola,Olahraga,Semarang,Website,2,1077557,0.05,2047358.3
+TRX00928,2025-07-30,C0219,Rak,Rumah Tangga,Yogyakarta,Marketplace,4,2070880,0.05,7869344.0
+TRX00332,2025-07-30,C0152,Rak,Rumah Tangga,Yogyakarta,Mobile App,3,946816,0.05,2698425.6
+TRX00230,2025-07-30,C0150,Mouse,Elektronik,Yogyakarta,Website,4,689282,0.05,2619271.6
+TRX00823,2025-07-30,C0045,Sepatu,Fashion,Jakarta,Marketplace,2,781636,0.05,1485108.4
+TRX00770,2025-07-30,C0025,Monitor,Elektronik,Surabaya,Website,1,1190449,0.1,1071404.1
+TRX00964,2025-07-31,C0065,Monitor,Elektronik,Jakarta,Website,4,1195958,0.15,4066257.2
+TRX00815,2025-07-31,C0126,Raket,Olahraga,Yogyakarta,Marketplace,2,784172,0.1,1411509.6
+TRX00366,2025-08-01,C0216,Blender,Rumah Tangga,Bandung,Mobile App,4,1543934,0.15,5249375.6
+TRX00316,2025-08-01,C0172,Matras,Olahraga,Surabaya,Mobile App,2,1569603,0.15,2668325.1
+TRX00217,2025-08-02,C0117,Tas,Fashion,Bandung,Marketplace,4,1697608,0.1,6111388.8
+TRX00353,2025-08-02,C0143,Monitor,Elektronik,Yogyakarta,Marketplace,4,638158,0.05,2425000.4
+TRX00596,2025-08-03,C0088,Rak,Rumah Tangga,Jakarta,Marketplace,3,1615615,0.0,4846845.0
+TRX00075,2025-08-03,C0221,Jaket,Fashion,Surabaya,Marketplace,1,939465,0.1,845518.5
+TRX00723,2025-08-03,C0279,Blender,Rumah Tangga,Bandung,Marketplace,4,781658,0.05,2970300.4
+TRX00011,2025-08-03,C0252,Rak,Rumah Tangga,Jakarta,Mobile App,4,1634398,0.05,6210712.4
+TRX00397,2025-08-03,C0177,Keyboard,Elektronik,Semarang,Mobile App,3,697341,0.05,1987421.85
+TRX00922,2025-08-05,C0001,Sepatu,Fashion,Jakarta,Marketplace,3,2053011,0.15,5235178.05
+TRX00654,2025-08-05,C0026,Keyboard,Elektronik,Yogyakarta,Mobile App,1,1752457,0.1,1577211.3
+TRX00107,2025-08-06,C0073,Matras,Olahraga,Bandung,Website,1,101745,0.05,96657.75
+TRX00952,2025-08-06,C0189,Tas,Fashion,Yogyakarta,Website,1,1459993,0.05,1386993.35
+TRX00890,2025-08-06,C0273,Jaket,Fashion,Surabaya,Marketplace,3,966992,0.15,2465829.6
+TRX00347,2025-08-06,C0161,Kaos,Fashion,Bandung,Website,3,1913236,0.1,5165737.2
+TRX00426,2025-08-07,C0082,Kaos,Fashion,Semarang,Marketplace,1,1522178,0.05,1446069.1
+TRX00719,2025-08-08,C0065,Rak,Rumah Tangga,Surabaya,Marketplace,4,1591037,0.05,6045940.6
+TRX00647,2025-08-08,C0094,Kaos,Fashion,Jakarta,Marketplace,3,539415,0.15,1375508.25
+TRX00570,2025-08-08,C0215,Kipas,Rumah Tangga,Surabaya,Website,1,1658795,0.1,1492915.5
+TRX00917,2025-08-08,C0018,Tas,Fashion,Surabaya,Marketplace,4,787197,0.1,2833909.2
+TRX00330,2025-08-09,C0014,Monitor,Elektronik,Surabaya,Website,3,1388486,0.15,3540639.3
+TRX00683,2025-08-09,C0022,Blender,Rumah Tangga,Semarang,Marketplace,3,376284,0.05,1072409.4
+TRX00439,2025-08-09,C0231,Tas,Fashion,Yogyakarta,Marketplace,3,2382214,0.05,6789309.9
+TRX00575,2025-08-10,C0061,Kaos,Fashion,Jakarta,Mobile App,3,1725502,0.05,4917680.7
+TRX00462,2025-08-10,C0233,Kaos,Fashion,Bandung,Website,3,965113,0.1,2605805.1
+TRX00097,2025-08-10,C0251,Bola,Olahraga,Jakarta,Website,4,690053,0.0,2760212.0
+TRX00852,2025-08-10,C0051,Tas,Fashion,Surabaya,Mobile App,3,1381379,0.05,3936930.15
+TRX00149,2025-08-12,C0141,Monitor,Elektronik,Surabaya,Marketplace,3,1088896,0.0,3266688.0
+TRX00373,2025-08-13,C0134,Bola,Olahraga,Surabaya,Marketplace,2,1810462,0.1,3258831.6
+TRX00465,2025-08-13,C0217,Lampu,Rumah Tangga,Yogyakarta,Mobile App,3,429039,0.15,1094049.45
+TRX00945,2025-08-14,C0053,Mouse,Elektronik,Bandung,Marketplace,1,1305973,0.1,1175375.7
+TRX00613,2025-08-14,C0208,Sepatu,Fashion,Yogyakarta,Mobile App,1,2329042,0.05,2212589.9
+TRX00473,2025-08-14,C0015,Rak,Rumah Tangga,Yogyakarta,Mobile App,1,2136453,0.05,2029630.35
+TRX00195,2025-08-14,C0124,Matras,Olahraga,Surabaya,Website,3,376916,0.1,1017673.2
+TRX00888,2025-08-14,C0105,Kipas,Rumah Tangga,Semarang,Website,1,143246,0.1,128921.4
+TRX00937,2025-08-14,C0199,Kaos,Fashion,Jakarta,Website,4,1023215,0.0,4092860.0
+TRX00159,2025-08-14,C0053,Keyboard,Elektronik,Semarang,Marketplace,2,1755215,0.0,3510430.0
+TRX00017,2025-08-15,C0101,Botol Minum,Olahraga,Surabaya,Website,3,1371685,0.1,3703549.5
+TRX00112,2025-08-15,C0015,Bola,Olahraga,Jakarta,Marketplace,2,168033,0.05,319262.7
+TRX00628,2025-08-15,C0139,Raket,Olahraga,Jakarta,Website,4,1431173,0.0,5724692.0
+TRX00460,2025-08-16,C0188,Botol Minum,Olahraga,Bandung,Mobile App,3,1111404,0.0,3334212.0
+TRX00098,2025-08-17,C0066,Raket,Olahraga,Surabaya,Marketplace,3,2035838,0.1,5496762.6
+TRX00809,2025-08-17,C0171,Matras,Olahraga,Yogyakarta,Mobile App,1,282117,0.0,282117.0
+TRX00298,2025-08-17,C0086,Kipas,Rumah Tangga,Yogyakarta,Mobile App,2,338859,0.05,643832.1
+TRX00282,2025-08-19,C0288,Keyboard,Elektronik,Jakarta,Website,4,1983460,0.05,7537148.0
+TRX00020,2025-08-19,C0237,Botol Minum,Olahraga,Surabaya,Website,1,1509933,0.1,1358939.7
+TRX00133,2025-08-19,C0157,Lampu,Rumah Tangga,Jakarta,Website,4,1366128,0.05,5191286.4
+TRX00598,2025-08-19,C0119,Lampu,Rumah Tangga,Semarang,Website,4,81085,0.15,275689.0
+TRX00019,2025-08-19,C0241,Bola,Olahraga,Semarang,Website,3,2400770,0.15,6121963.5
+TRX00306,2025-08-20,C0277,Keyboard,Elektronik,Semarang,Marketplace,4,1512073,0.15,5141048.2
+TRX00393,2025-08-21,C0265,Monitor,Elektronik,Yogyakarta,Website,3,1392057,0.05,3967362.45
+TRX00024,2025-08-21,C0259,Mouse,Elektronik,Surabaya,Website,1,1553165,0.15,1320190.25
+TRX00526,2025-08-21,C0100,Headphone,Elektronik,Surabaya,Mobile App,4,827567,0.05,3144754.6
+TRX00035,2025-08-21,C0099,Monitor,Elektronik,Surabaya,Marketplace,3,1291082,0.0,3873246.0
+TRX00868,2025-08-22,C0282,Kaos,Fashion,Jakarta,Marketplace,2,876547,0.15,1490129.9
+TRX00799,2025-08-24,C0098,Headphone,Elektronik,Bandung,Mobile App,2,2188657,0.1,3939582.6
+TRX00848,2025-08-24,C0282,Keyboard,Elektronik,Yogyakarta,Mobile App,2,993831,0.05,1888278.9
+TRX00004,2025-08-24,C0049,Monitor,Elektronik,Surabaya,Marketplace,2,1446025,0.0,2892050.0
+TRX00735,2025-08-25,C0070,Blender,Rumah Tangga,Semarang,Mobile App,3,1960617,0.05,5587758.45
+TRX00391,2025-08-25,C0177,Rak,Rumah Tangga,Yogyakarta,Website,3,123869,0.15,315865.95
+TRX00198,2025-08-25,C0289,Botol Minum,Olahraga,Surabaya,Website,4,1260209,0.1,4536752.4
+TRX00625,2025-08-25,C0072,Bola,Olahraga,Surabaya,Mobile App,3,348783,0.15,889396.65
+TRX00660,2025-08-25,C0194,Bola,Olahraga,Surabaya,Mobile App,4,1605289,0.15,5457982.6
+TRX00060,2025-08-26,C0204,Bola,Olahraga,Bandung,Mobile App,1,1798014,0.05,1708113.3
+TRX00229,2025-08-26,C0173,Mouse,Elektronik,Yogyakarta,Marketplace,3,2042825,0.1,5515627.5
+TRX00358,2025-08-26,C0104,Raket,Olahraga,Bandung,Mobile App,3,464600,0.1,1254420.0
+TRX00652,2025-08-27,C0072,Keyboard,Elektronik,Yogyakarta,Marketplace,2,1160178,0.05,2204338.2
+TRX00597,2025-08-27,C0223,Rak,Rumah Tangga,Jakarta,Marketplace,2,1796724,0.0,3593448.0
+TRX00030,2025-08-28,C0144,Tas,Fashion,Jakarta,Website,2,2068163,0.05,3929509.7
+TRX00445,2025-08-29,C0154,Lampu,Rumah Tangga,Bandung,Mobile App,3,491904,0.0,1475712.0
+TRX00191,2025-08-29,C0061,Kipas,Rumah Tangga,Surabaya,Mobile App,4,126898,0.05,482212.4
+TRX00472,2025-08-29,C0005,Kipas,Rumah Tangga,Semarang,Website,2,2397693,0.05,4555616.7
+TRX00591,2025-08-30,C0209,Rak,Rumah Tangga,Yogyakarta,Mobile App,2,312091,0.05,592972.9
+TRX00655,2025-08-30,C0146,Matras,Olahraga,Semarang,Website,3,419349,0.15,1069339.95
+TRX00269,2025-08-30,C0069,Kaos,Fashion,Jakarta,Marketplace,4,284386,0.05,1080666.8
+TRX00998,2025-08-30,C0117,Kipas,Rumah Tangga,Bandung,Website,3,793264,0.05,2260802.4
+TRX00643,2025-08-30,C0138,Tas,Fashion,Jakarta,Website,3,2073615,0.15,5287718.25
+TRX00080,2025-08-30,C0220,Sepatu,Fashion,Bandung,Website,1,1929490,0.0,1929490.0
+TRX00674,2025-08-31,C0018,Sepatu,Fashion,Surabaya,Website,4,1464474,0.0,5857896.0
+TRX00630,2025-09-01,C0068,Matras,Olahraga,Bandung,Website,3,2091381,0.0,6274143.0
+TRX00882,2025-09-01,C0182,Bola,Olahraga,Semarang,Marketplace,1,1240411,0.05,1178390.45
+TRX00144,2025-09-01,C0025,Keyboard,Elektronik,Bandung,Marketplace,3,2160376,0.1,5833015.2
+TRX00773,2025-09-01,C0274,Kipas,Rumah Tangga,Semarang,Website,2,952153,0.0,1904306.0
+TRX00571,2025-09-02,C0062,Matras,Olahraga,Bandung,Mobile App,2,2008691,0.0,4017382.0
+TRX00556,2025-09-02,C0295,Monitor,Elektronik,Bandung,Website,4,738332,0.0,2953328.0
+TRX00653,2025-09-02,C0163,Kaos,Fashion,Semarang,Mobile App,1,1147996,0.1,1033196.4
+TRX00244,2025-09-02,C0059,Headphone,Elektronik,Yogyakarta,Website,3,220102,0.05,627290.7
+TRX00737,2025-09-03,C0247,Kaos,Fashion,Yogyakarta,Website,2,1499589,0.1,2699260.2
+TRX00870,2025-09-03,C0110,Jaket,Fashion,Yogyakarta,Mobile App,3,2205091,0.1,5953745.7
+TRX00422,2025-09-03,C0149,Blender,Rumah Tangga,Surabaya,Marketplace,3,838140,0.15,2137257.0
+TRX00911,2025-09-03,C0251,Headphone,Elektronik,Jakarta,Marketplace,2,1357046,0.0,2714092.0
+TRX00299,2025-09-03,C0230,Blender,Rumah Tangga,Yogyakarta,Mobile App,3,113037,0.0,339111.0
+TRX00792,2025-09-03,C0237,Rak,Rumah Tangga,Surabaya,Website,4,1565509,0.1,5635832.4
+TRX00726,2025-09-03,C0244,Jaket,Fashion,Bandung,Mobile App,1,2242942,0.15,1906500.7
+TRX00840,2025-09-04,C0019,Kipas,Rumah Tangga,Bandung,Mobile App,4,877150,0.0,3508600.0
+TRX00710,2025-09-04,C0129,Monitor,Elektronik,Semarang,Marketplace,1,658986,0.15,560138.1
+TRX00182,2025-09-04,C0269,Blender,Rumah Tangga,Yogyakarta,Mobile App,2,509297,0.1,916734.6
+TRX00510,2025-09-04,C0216,Matras,Olahraga,Surabaya,Website,2,2328669,0.0,4657338.0
+TRX00519,2025-09-05,C0029,Kipas,Rumah Tangga,Bandung,Marketplace,4,1618146,0.05,6148954.8
+TRX00284,2025-09-06,C0180,Kaos,Fashion,Bandung,Mobile App,1,265400,0.05,252130.0
+TRX00062,2025-09-07,C0147,Kaos,Fashion,Bandung,Website,4,1691249,0.1,6088496.4
+TRX00207,2025-09-08,C0227,Raket,Olahraga,Semarang,Website,4,599148,0.15,2037103.2
+TRX00295,2025-09-09,C0097,Matras,Olahraga,Semarang,Marketplace,3,2025154,0.15,5164142.7
+TRX00303,2025-09-09,C0082,Tas,Fashion,Surabaya,Website,4,1779057,0.15,6048793.8
+TRX00800,2025-09-10,C0038,Lampu,Rumah Tangga,Surabaya,Mobile App,3,328518,0.15,837720.9
+TRX00076,2025-09-10,C0230,Sepatu,Fashion,Yogyakarta,Mobile App,1,1826203,0.05,1734892.85
+TRX00582,2025-09-10,C0269,Mouse,Elektronik,Jakarta,Marketplace,3,1276402,0.1,3446285.4
+TRX00134,2025-09-11,C0196,Headphone,Elektronik,Bandung,Mobile App,3,1130730,0.0,3392190.0
+TRX00878,2025-09-12,C0143,Sepatu,Fashion,Semarang,Website,4,175851,0.1,633063.6
+TRX00992,2025-09-12,C0030,Matras,Olahraga,Bandung,Website,2,680458,0.05,1292870.2
+TRX00313,2025-09-12,C0266,Headphone,Elektronik,Yogyakarta,Marketplace,3,173257,0.05,493782.45
+TRX00154,2025-09-12,C0054,Lampu,Rumah Tangga,Jakarta,Marketplace,3,1306182,0.15,3330764.1
+TRX00777,2025-09-13,C0009,Lampu,Rumah Tangga,Yogyakarta,Marketplace,3,1737023,0.05,4950515.55
+TRX00288,2025-09-13,C0266,Sepatu,Fashion,Jakarta,Mobile App,2,1753377,0.15,2980740.9
+TRX00212,2025-09-14,C0058,Matras,Olahraga,Semarang,Mobile App,1,1460706,0.0,1460706.0
+TRX00673,2025-09-15,C0121,Lampu,Rumah Tangga,Bandung,Mobile App,2,178447,0.15,303359.9
+TRX00910,2025-09-15,C0063,Rak,Rumah Tangga,Semarang,Marketplace,1,543896,0.1,489506.4
+TRX00929,2025-09-16,C0168,Monitor,Elektronik,Surabaya,Marketplace,4,119093,0.15,404916.2
+TRX00776,2025-09-17,C0109,Sepatu,Fashion,Bandung,Website,1,1577553,0.0,1577553.0
+TRX00692,2025-09-17,C0108,Sepatu,Fashion,Surabaya,Mobile App,2,465105,0.15,790678.5
+TRX00479,2025-09-17,C0108,Blender,Rumah Tangga,Surabaya,Website,2,1222341,0.05,2322447.9
+TRX00188,2025-09-17,C0059,Keyboard,Elektronik,Semarang,Website,3,229352,0.15,584847.6
+TRX00885,2025-09-18,C0221,Sepatu,Fashion,Surabaya,Mobile App,3,679112,0.05,1935469.2
+TRX00706,2025-09-18,C0109,Keyboard,Elektronik,Surabaya,Marketplace,4,1891646,0.05,7188254.8
+TRX00015,2025-09-18,C0231,Raket,Olahraga,Bandung,Website,1,636146,0.1,572531.4
+TRX00190,2025-09-19,C0005,Kaos,Fashion,Yogyakarta,Mobile App,3,1076553,0.15,2745210.15
+TRX00530,2025-09-19,C0176,Keyboard,Elektronik,Jakarta,Mobile App,4,325049,0.15,1105166.6
+TRX00389,2025-09-19,C0214,Headphone,Elektronik,Jakarta,Mobile App,3,1786263,0.05,5090849.55
+TRX00507,2025-09-19,C0245,Headphone,Elektronik,Surabaya,Website,1,2493336,0.05,2368669.2
+TRX00359,2025-09-20,C0259,Botol Minum,Olahraga,Surabaya,Mobile App,4,921877,0.05,3503132.6
+TRX00265,2025-09-20,C0172,Tas,Fashion,Yogyakarta,Mobile App,4,205683,0.15,699322.2
+TRX00455,2025-09-21,C0263,Headphone,Elektronik,Semarang,Mobile App,1,1680369,0.15,1428313.65
+TRX00225,2025-09-21,C0178,Rak,Rumah Tangga,Semarang,Mobile App,2,83320,0.15,141644.0
+TRX00580,2025-09-21,C0182,Bola,Olahraga,Yogyakarta,Mobile App,2,996405,0.05,1893169.5
+TRX00155,2025-09-21,C0291,Mouse,Elektronik,Surabaya,Website,4,1778096,0.1,6401145.6
+TRX00446,2025-09-21,C0157,Kaos,Fashion,Semarang,Marketplace,4,864422,0.05,3284803.6
+TRX00174,2025-09-21,C0149,Matras,Olahraga,Jakarta,Marketplace,4,749983,0.1,2699938.8
+TRX00957,2025-09-22,C0271,Sepatu,Fashion,Bandung,Mobile App,1,239937,0.0,239937.0
+TRX00184,2025-09-23,C0065,Botol Minum,Olahraga,Jakarta,Marketplace,3,920123,0.0,2760369.0
+TRX00527,2025-09-23,C0079,Monitor,Elektronik,Surabaya,Mobile App,3,1959824,0.05,5585498.4
+TRX00400,2025-09-23,C0210,Sepatu,Fashion,Surabaya,Mobile App,3,1526402,0.0,4579206.0
+TRX00744,2025-09-23,C0029,Lampu,Rumah Tangga,Surabaya,Mobile App,3,1256126,0.1,3391540.2
+TRX00720,2025-09-24,C0154,Matras,Olahraga,Semarang,Marketplace,4,396030,0.1,1425708.0
+TRX00382,2025-09-24,C0064,Monitor,Elektronik,Bandung,Website,4,2157037,0.1,7765333.2
+TRX00219,2025-09-24,C0214,Headphone,Elektronik,Surabaya,Website,2,2198347,0.0,4396694.0
+TRX00850,2025-09-25,C0296,Botol Minum,Olahraga,Bandung,Mobile App,3,1072509,0.1,2895774.3
+TRX00858,2025-09-25,C0004,Blender,Rumah Tangga,Bandung,Website,3,258606,0.0,775818.0
+TRX00177,2025-09-27,C0117,Kaos,Fashion,Jakarta,Marketplace,2,2428837,0.1,4371906.6
+TRX00289,2025-09-27,C0110,Headphone,Elektronik,Yogyakarta,Marketplace,4,1128560,0.1,4062816.0
+TRX00561,2025-09-28,C0139,Kaos,Fashion,Yogyakarta,Mobile App,2,1279458,0.0,2558916.0
+TRX00369,2025-09-28,C0289,Botol Minum,Olahraga,Semarang,Website,3,2334139,0.05,6652296.15
+TRX00005,2025-09-28,C0190,Blender,Rumah Tangga,Surabaya,Marketplace,4,704811,0.15,2396357.4
+TRX00967,2025-09-28,C0249,Mouse,Elektronik,Bandung,Marketplace,3,2013957,0.15,5135590.35
+TRX00802,2025-09-29,C0122,Headphone,Elektronik,Jakarta,Marketplace,3,1083237,0.0,3249711.0
+TRX00113,2025-09-30,C0231,Monitor,Elektronik,Bandung,Mobile App,3,2369049,0.0,7107147.0
+TRX00796,2025-09-30,C0024,Rak,Rumah Tangga,Semarang,Marketplace,3,1411212,0.1,3810272.4
+TRX00419,2025-09-30,C0099,Blender,Rumah Tangga,Semarang,Mobile App,3,1242931,0.0,3728793.0
+TRX00047,2025-09-30,C0104,Sepatu,Fashion,Jakarta,Website,3,1920785,0.1,5186119.5
+TRX00618,2025-09-30,C0058,Monitor,Elektronik,Bandung,Marketplace,1,2428227,0.0,2428227.0
+TRX00218,2025-10-01,C0095,Bola,Olahraga,Surabaya,Website,4,765472,0.0,3061888.0
+TRX00714,2025-10-02,C0102,Bola,Olahraga,Surabaya,Website,4,1702390,0.1,6128604.0
+TRX00420,2025-10-02,C0165,Matras,Olahraga,Yogyakarta,Website,4,227912,0.05,866065.6
+TRX00993,2025-10-02,C0261,Lampu,Rumah Tangga,Surabaya,Marketplace,4,131171,0.0,524684.0
+TRX00536,2025-10-02,C0164,Raket,Olahraga,Surabaya,Marketplace,2,903329,0.1,1625992.2
+TRX00361,2025-10-02,C0032,Monitor,Elektronik,Jakarta,Marketplace,2,323349,0.05,614363.1
+TRX00079,2025-10-02,C0182,Botol Minum,Olahraga,Surabaya,Mobile App,4,1265557,0.1,4556005.2
+TRX00245,2025-10-03,C0181,Mouse,Elektronik,Bandung,Marketplace,4,2443293,0.05,9284513.4
+TRX00781,2025-10-03,C0236,Mouse,Elektronik,Jakarta,Website,1,67118,0.1,60406.2
+TRX00641,2025-10-04,C0070,Tas,Fashion,Jakarta,Marketplace,2,2131742,0.0,4263484.0
+TRX00906,2025-10-04,C0227,Rak,Rumah Tangga,Jakarta,Marketplace,1,123568,0.0,123568.0
+TRX00041,2025-10-04,C0286,Tas,Fashion,Jakarta,Marketplace,3,1249386,0.05,3560750.1
+TRX00367,2025-10-04,C0156,Rak,Rumah Tangga,Bandung,Mobile App,2,1111339,0.05,2111544.1
+TRX00266,2025-10-04,C0214,Kipas,Rumah Tangga,Semarang,Website,2,261830,0.05,497477.0
+TRX00162,2025-10-05,C0235,Headphone,Elektronik,Semarang,Mobile App,1,372918,0.05,354272.1
+TRX00490,2025-10-05,C0237,Lampu,Rumah Tangga,Jakarta,Website,2,817876,0.0,1635752.0
+TRX00254,2025-10-06,C0129,Blender,Rumah Tangga,Jakarta,Website,2,86321,0.0,172642.0
+TRX00577,2025-10-06,C0204,Jaket,Fashion,Jakarta,Website,3,1868036,0.1,5043697.2
+TRX00849,2025-10-06,C0254,Kaos,Fashion,Semarang,Mobile App,3,2366374,0.0,7099122.0
+TRX00418,2025-10-07,C0125,Raket,Olahraga,Surabaya,Website,4,921808,0.1,3318508.8
+TRX00063,2025-10-07,C0247,Bola,Olahraga,Bandung,Website,4,1639228,0.15,5573375.2
+TRX00213,2025-10-08,C0280,Blender,Rumah Tangga,Semarang,Mobile App,3,969484,0.15,2472184.2
+TRX00670,2025-10-08,C0237,Mouse,Elektronik,Jakarta,Mobile App,3,2455631,0.05,6998548.35
+TRX00116,2025-10-09,C0226,Kaos,Fashion,Surabaya,Marketplace,2,2338228,0.15,3974987.6
+TRX00824,2025-10-09,C0097,Blender,Rumah Tangga,Semarang,Website,4,807582,0.1,2907295.2
+TRX00167,2025-10-09,C0029,Lampu,Rumah Tangga,Yogyakarta,Marketplace,4,2168324,0.1,7805966.4
+TRX00915,2025-10-10,C0211,Rak,Rumah Tangga,Yogyakarta,Website,3,346956,0.05,988824.6
+TRX00018,2025-10-10,C0207,Keyboard,Elektronik,Bandung,Mobile App,2,2022990,0.1,3641382.0
+TRX00241,2025-10-11,C0121,Bola,Olahraga,Surabaya,Website,2,263567,0.15,448063.9
+TRX00404,2025-10-11,C0277,Lampu,Rumah Tangga,Surabaya,Mobile App,1,1411303,0.05,1340737.85
+TRX00679,2025-10-12,C0195,Monitor,Elektronik,Semarang,Marketplace,1,1544139,0.0,1544139.0
+TRX00278,2025-10-13,C0116,Kaos,Fashion,Semarang,Mobile App,2,1610354,0.1,2898637.2
+TRX00662,2025-10-13,C0230,Blender,Rumah Tangga,Bandung,Mobile App,1,825292,0.15,701498.2
+TRX00616,2025-10-14,C0254,Keyboard,Elektronik,Yogyakarta,Mobile App,1,1082499,0.1,974249.1
+TRX00705,2025-10-15,C0015,Mouse,Elektronik,Semarang,Website,3,1838220,0.05,5238927.0
+TRX00210,2025-10-15,C0130,Kipas,Rumah Tangga,Semarang,Mobile App,3,1436652,0.15,3663462.6
+TRX00708,2025-10-15,C0251,Raket,Olahraga,Semarang,Marketplace,2,918277,0.1,1652898.6
+TRX00095,2025-10-15,C0034,Matras,Olahraga,Semarang,Marketplace,1,1299728,0.15,1104768.8
+TRX00688,2025-10-15,C0187,Mouse,Elektronik,Semarang,Mobile App,3,1669282,0.0,5007846.0
+TRX00518,2025-10-16,C0141,Kaos,Fashion,Semarang,Mobile App,3,1438509,0.1,3883974.3
+TRX00348,2025-10-16,C0081,Raket,Olahraga,Yogyakarta,Website,2,179350,0.1,322830.0
+TRX00444,2025-10-17,C0248,Kipas,Rumah Tangga,Bandung,Marketplace,3,386907,0.1,1044648.9
+TRX00635,2025-10-17,C0067,Raket,Olahraga,Bandung,Mobile App,1,1351133,0.0,1351133.0
+TRX00545,2025-10-18,C0069,Sepatu,Fashion,Jakarta,Marketplace,4,1408126,0.1,5069253.6
+TRX00286,2025-10-18,C0158,Raket,Olahraga,Bandung,Mobile App,2,717689,0.05,1363609.1
+TRX00522,2025-10-18,C0208,Kipas,Rumah Tangga,Bandung,Mobile App,2,1144409,0.0,2288818.0
+TRX00677,2025-10-19,C0008,Sepatu,Fashion,Yogyakarta,Mobile App,1,489358,0.0,489358.0
+TRX00260,2025-10-19,C0203,Raket,Olahraga,Surabaya,Marketplace,3,2496459,0.0,7489377.0
+TRX00640,2025-10-21,C0253,Headphone,Elektronik,Bandung,Mobile App,2,1033667,0.0,2067334.0
+TRX00003,2025-10-21,C0192,Keyboard,Elektronik,Semarang,Website,4,1420455,0.05,5397729.0
+TRX00099,2025-10-21,C0098,Blender,Rumah Tangga,Bandung,Mobile App,4,377359,0.05,1433964.2
+TRX00322,2025-10-22,C0108,Sepatu,Fashion,Jakarta,Website,1,918374,0.05,872455.3
+TRX00523,2025-10-22,C0219,Jaket,Fashion,Yogyakarta,Marketplace,3,1713129,0.1,4625448.3
+TRX00695,2025-10-23,C0225,Bola,Olahraga,Yogyakarta,Website,4,906841,0.05,3445995.8
+TRX00601,2025-10-23,C0072,Monitor,Elektronik,Semarang,Marketplace,1,1856210,0.05,1763399.5
+TRX00357,2025-10-24,C0164,Botol Minum,Olahraga,Yogyakarta,Website,4,1278807,0.15,4347943.8
+TRX00141,2025-10-24,C0214,Sepatu,Fashion,Surabaya,Marketplace,2,548716,0.15,932817.2
+TRX00033,2025-10-25,C0099,Rak,Rumah Tangga,Semarang,Mobile App,2,875816,0.1,1576468.8
+TRX00923,2025-10-25,C0146,Matras,Olahraga,Bandung,Mobile App,4,1858516,0.05,7062360.8
+TRX00716,2025-10-25,C0240,Sepatu,Fashion,Surabaya,Mobile App,4,1970967,0.15,6701287.8
+TRX00480,2025-10-26,C0245,Lampu,Rumah Tangga,Bandung,Mobile App,1,1519793,0.1,1367813.7
+TRX00137,2025-10-26,C0283,Kipas,Rumah Tangga,Yogyakarta,Marketplace,4,387827,0.05,1473742.6
+TRX00968,2025-10-26,C0075,Mouse,Elektronik,Bandung,Mobile App,3,1092137,0.15,2784949.35
+TRX00881,2025-10-27,C0090,Botol Minum,Olahraga,Yogyakarta,Website,2,2203268,0.0,4406536.0
+TRX00846,2025-10-28,C0212,Blender,Rumah Tangga,Surabaya,Website,2,1400816,0.0,2801632.0
+TRX00013,2025-10-28,C0065,Botol Minum,Olahraga,Jakarta,Marketplace,1,1335160,0.1,1201644.0
+TRX00930,2025-10-29,C0141,Botol Minum,Olahraga,Surabaya,Mobile App,1,1699959,0.15,1444965.15
+TRX00431,2025-10-30,C0163,Monitor,Elektronik,Surabaya,Mobile App,1,1157229,0.05,1099367.55
+TRX00371,2025-10-30,C0294,Raket,Olahraga,Yogyakarta,Marketplace,3,1354766,0.15,3454653.3
+TRX00492,2025-10-30,C0154,Kipas,Rumah Tangga,Yogyakarta,Website,4,1165244,0.1,4194878.4
+TRX00279,2025-10-30,C0208,Bola,Olahraga,Bandung,Mobile App,1,2189980,0.1,1970982.0
+TRX00583,2025-10-31,C0291,Raket,Olahraga,Bandung,Website,1,373258,0.1,335932.2
+TRX00960,2025-11-01,C0220,Headphone,Elektronik,Yogyakarta,Website,1,1085865,0.1,977278.5
+TRX00150,2025-11-01,C0286,Raket,Olahraga,Surabaya,Mobile App,2,314223,0.0,628446.0
+TRX00500,2025-11-02,C0030,Raket,Olahraga,Yogyakarta,Website,3,1252060,0.05,3568371.0
+TRX00728,2025-11-02,C0230,Jaket,Fashion,Surabaya,Website,4,1098966,0.0,4395864.0
+TRX00424,2025-11-04,C0070,Blender,Rumah Tangga,Bandung,Mobile App,4,2277503,0.15,7743510.2
+TRX00032,2025-11-04,C0128,Sepatu,Fashion,Bandung,Website,4,192483,0.1,692938.8
+TRX00296,2025-11-04,C0221,Bola,Olahraga,Semarang,Mobile App,3,1010612,0.15,2577060.6
+TRX00100,2025-11-04,C0249,Kipas,Rumah Tangga,Jakarta,Marketplace,3,830722,0.05,2367557.7
+TRX00302,2025-11-04,C0256,Lampu,Rumah Tangga,Yogyakarta,Mobile App,3,513547,0.1,1386576.9
+TRX00131,2025-11-05,C0104,Headphone,Elektronik,Surabaya,Marketplace,2,488774,0.05,928670.6
+TRX00559,2025-11-06,C0156,Matras,Olahraga,Jakarta,Website,4,1521867,0.0,6087468.0
+TRX00918,2025-11-06,C0254,Headphone,Elektronik,Bandung,Marketplace,4,79777,0.15,271241.8
+TRX00118,2025-11-07,C0137,Blender,Rumah Tangga,Surabaya,Marketplace,3,912557,0.15,2327020.35
+TRX00543,2025-11-07,C0003,Botol Minum,Olahraga,Bandung,Website,3,343851,0.0,1031553.0
+TRX00092,2025-11-07,C0006,Keyboard,Elektronik,Semarang,Website,1,320846,0.0,320846.0
+TRX00264,2025-11-08,C0241,Lampu,Rumah Tangga,Bandung,Website,3,113646,0.1,306844.2
+TRX00169,2025-11-08,C0289,Sepatu,Fashion,Bandung,Marketplace,2,1365573,0.0,2731146.0
+TRX00049,2025-11-09,C0036,Kaos,Fashion,Yogyakarta,Website,1,847079,0.15,720017.15
+TRX00549,2025-11-09,C0214,Keyboard,Elektronik,Jakarta,Website,4,126240,0.1,454464.0
+TRX00606,2025-11-09,C0106,Lampu,Rumah Tangga,Yogyakarta,Mobile App,3,1511312,0.1,4080542.4
+TRX00619,2025-11-11,C0111,Mouse,Elektronik,Surabaya,Website,4,1962493,0.15,6672476.2
+TRX00615,2025-11-11,C0287,Rak,Rumah Tangga,Yogyakarta,Marketplace,4,493066,0.0,1972264.0
+TRX00091,2025-11-11,C0283,Keyboard,Elektronik,Jakarta,Website,1,185230,0.05,175968.5
+TRX00676,2025-11-11,C0283,Raket,Olahraga,Semarang,Website,2,1759813,0.05,3343644.7
+TRX00969,2025-11-11,C0039,Lampu,Rumah Tangga,Surabaya,Marketplace,2,290617,0.1,523110.6
+TRX00449,2025-11-12,C0217,Headphone,Elektronik,Bandung,Marketplace,3,2179593,0.05,6211840.05
+TRX00196,2025-11-12,C0176,Matras,Olahraga,Yogyakarta,Website,2,1664737,0.0,3329474.0
+TRX00139,2025-11-12,C0171,Kaos,Fashion,Semarang,Website,3,720688,0.15,1837754.4
+TRX00183,2025-11-14,C0245,Botol Minum,Olahraga,Semarang,Website,1,590659,0.05,561126.05
+TRX00197,2025-11-14,C0115,Headphone,Elektronik,Bandung,Marketplace,1,175991,0.15,149592.35
+TRX00835,2025-11-14,C0137,Bola,Olahraga,Semarang,Website,2,1300104,0.15,2210176.8
+TRX00517,2025-11-14,C0050,Keyboard,Elektronik,Jakarta,Marketplace,3,313031,0.0,939093.0
+TRX00055,2025-11-15,C0275,Matras,Olahraga,Semarang,Mobile App,1,272866,0.15,231936.1
+TRX00334,2025-11-15,C0116,Lampu,Rumah Tangga,Jakarta,Marketplace,1,1878022,0.05,1784120.9
+TRX00512,2025-11-16,C0147,Matras,Olahraga,Semarang,Marketplace,1,1460023,0.15,1241019.55
+TRX00430,2025-11-16,C0126,Kipas,Rumah Tangga,Yogyakarta,Mobile App,2,692613,0.05,1315964.7
+TRX00410,2025-11-17,C0031,Botol Minum,Olahraga,Semarang,Website,4,665863,0.05,2530279.4
+TRX00961,2025-11-18,C0025,Sepatu,Fashion,Jakarta,Website,2,623722,0.05,1185071.8
+TRX00119,2025-11-18,C0220,Rak,Rumah Tangga,Surabaya,Marketplace,3,845543,0.05,2409797.55
+TRX00065,2025-11-19,C0065,Headphone,Elektronik,Jakarta,Mobile App,1,1454330,0.15,1236180.5
+TRX00272,2025-11-19,C0042,Raket,Olahraga,Yogyakarta,Marketplace,1,1627222,0.05,1545860.9
+TRX00753,2025-11-19,C0006,Matras,Olahraga,Yogyakarta,Website,2,1161288,0.15,1974189.6
+TRX00525,2025-11-19,C0134,Blender,Rumah Tangga,Surabaya,Mobile App,2,180356,0.05,342676.4
+TRX00496,2025-11-19,C0290,Monitor,Elektronik,Jakarta,Website,2,322919,0.15,548962.3
+TRX00659,2025-11-20,C0296,Jaket,Fashion,Surabaya,Mobile App,3,734494,0.05,2093307.9
+TRX00185,2025-11-20,C0146,Keyboard,Elektronik,Yogyakarta,Website,2,599239,0.05,1138554.1
+TRX00686,2025-11-20,C0300,Sepatu,Fashion,Bandung,Website,2,578036,0.05,1098268.4
+TRX00205,2025-11-20,C0219,Tas,Fashion,Jakarta,Mobile App,4,1706671,0.05,6485349.8
+TRX00494,2025-11-20,C0271,Raket,Olahraga,Surabaya,Website,3,275391,0.05,784864.35
+TRX00121,2025-11-20,C0275,Lampu,Rumah Tangga,Semarang,Website,2,2284693,0.05,4340916.7
+TRX00136,2025-11-20,C0173,Monitor,Elektronik,Bandung,Marketplace,1,2211924,0.1,1990731.6
+TRX00681,2025-11-22,C0164,Rak,Rumah Tangga,Bandung,Mobile App,4,2368620,0.0,9474480.0
+TRX00498,2025-11-22,C0138,Headphone,Elektronik,Yogyakarta,Website,4,2413128,0.05,9169886.4
+TRX00747,2025-11-23,C0015,Bola,Olahraga,Bandung,Website,2,1151627,0.0,2303254.0
+TRX00609,2025-11-23,C0249,Botol Minum,Olahraga,Surabaya,Mobile App,3,2264949,0.15,5775619.95
+TRX00791,2025-11-23,C0109,Botol Minum,Olahraga,Jakarta,Website,2,1851951,0.1,3333511.8
+TRX00855,2025-11-24,C0149,Lampu,Rumah Tangga,Jakarta,Marketplace,1,1514261,0.05,1438547.95
+TRX00428,2025-11-24,C0147,Headphone,Elektronik,Surabaya,Marketplace,1,1291968,0.15,1098172.8
+TRX00350,2025-11-26,C0005,Jaket,Fashion,Bandung,Mobile App,2,1307669,0.0,2615338.0
+TRX00743,2025-11-26,C0251,Tas,Fashion,Bandung,Marketplace,1,137593,0.15,116954.05
+TRX00189,2025-11-26,C0107,Blender,Rumah Tangga,Bandung,Website,3,1402564,0.0,4207692.0
+TRX00877,2025-11-26,C0169,Raket,Olahraga,Yogyakarta,Mobile App,1,1042652,0.1,938386.8
+TRX00566,2025-11-27,C0122,Tas,Fashion,Surabaya,Marketplace,4,1644874,0.15,5592571.6
+TRX00468,2025-11-27,C0143,Monitor,Elektronik,Semarang,Mobile App,4,552367,0.05,2098994.6
+TRX00240,2025-11-28,C0257,Blender,Rumah Tangga,Yogyakarta,Marketplace,1,1092377,0.05,1037758.15
+TRX00499,2025-11-28,C0038,Raket,Olahraga,Surabaya,Marketplace,2,2185730,0.1,3934314.0
+TRX00399,2025-11-28,C0243,Rak,Rumah Tangga,Jakarta,Marketplace,1,915363,0.0,915363.0
+TRX00476,2025-11-29,C0050,Rak,Rumah Tangga,Surabaya,Marketplace,4,1253920,0.1,4514112.0
+TRX00988,2025-11-29,C0110,Raket,Olahraga,Yogyakarta,Mobile App,4,275409,0.05,1046554.2
+TRX00395,2025-11-29,C0127,Monitor,Elektronik,Yogyakarta,Website,2,523866,0.1,942958.8
+TRX00812,2025-11-30,C0009,Monitor,Elektronik,Surabaya,Marketplace,1,2083436,0.05,1979264.2
+TRX00261,2025-11-30,C0052,Bola,Olahraga,Surabaya,Website,3,308517,0.05,879273.45
+TRX00375,2025-11-30,C0084,Matras,Olahraga,Jakarta,Website,3,2273650,0.05,6479902.5
+TRX00826,2025-11-30,C0154,Raket,Olahraga,Surabaya,Marketplace,3,583285,0.15,1487376.75
+TRX00751,2025-11-30,C0284,Keyboard,Elektronik,Bandung,Marketplace,1,1413133,0.1,1271819.7
+TRX00902,2025-11-30,C0097,Rak,Rumah Tangga,Yogyakarta,Marketplace,1,1818753,0.0,1818753.0
+TRX00234,2025-12-01,C0262,Keyboard,Elektronik,Bandung,Marketplace,4,1513807,0.05,5752466.6
+TRX00886,2025-12-02,C0292,Blender,Rumah Tangga,Jakarta,Marketplace,4,1992517,0.1,7173061.2
+TRX00771,2025-12-02,C0236,Keyboard,Elektronik,Bandung,Mobile App,1,570082,0.05,541577.9
+TRX00845,2025-12-02,C0071,Rak,Rumah Tangga,Jakarta,Mobile App,4,323541,0.15,1100039.4
+TRX00931,2025-12-03,C0258,Monitor,Elektronik,Jakarta,Website,1,1485367,0.1,1336830.3
+TRX00979,2025-12-03,C0069,Headphone,Elektronik,Yogyakarta,Mobile App,2,289647,0.1,521364.6
+TRX00338,2025-12-03,C0051,Mouse,Elektronik,Yogyakarta,Marketplace,1,2376133,0.05,2257326.35
+TRX00727,2025-12-03,C0210,Raket,Olahraga,Jakarta,Website,3,368953,0.05,1051516.05
+TRX00170,2025-12-03,C0201,Raket,Olahraga,Bandung,Mobile App,4,1559090,0.1,5612724.0
+TRX00788,2025-12-03,C0174,Tas,Fashion,Surabaya,Mobile App,1,200653,0.1,180587.7
+TRX00754,2025-12-04,C0066,Headphone,Elektronik,Bandung,Marketplace,2,881635,0.05,1675106.5
+TRX00859,2025-12-04,C0197,Jaket,Fashion,Surabaya,Mobile App,1,78885,0.15,67052.25
+TRX00841,2025-12-04,C0181,Keyboard,Elektronik,Surabaya,Mobile App,2,1491945,0.15,2536306.5
+TRX00590,2025-12-05,C0064,Lampu,Rumah Tangga,Semarang,Website,2,915256,0.05,1738986.4
+TRX00509,2025-12-05,C0043,Blender,Rumah Tangga,Semarang,Marketplace,4,362863,0.15,1233734.2
+TRX00007,2025-12-06,C0092,Tas,Fashion,Semarang,Marketplace,1,1515689,0.05,1439904.55
+TRX00866,2025-12-07,C0057,Botol Minum,Olahraga,Jakarta,Marketplace,4,1565412,0.05,5948565.6
+TRX00690,2025-12-07,C0004,Rak,Rumah Tangga,Bandung,Marketplace,3,183248,0.1,494769.6
+TRX00078,2025-12-08,C0145,Rak,Rumah Tangga,Jakarta,Website,1,1112383,0.0,1112383.0
+TRX00277,2025-12-08,C0130,Tas,Fashion,Semarang,Mobile App,2,543948,0.1,979106.4
+TRX00805,2025-12-08,C0214,Keyboard,Elektronik,Bandung,Marketplace,3,1025112,0.15,2614035.6
+TRX00342,2025-12-08,C0220,Tas,Fashion,Surabaya,Marketplace,2,1828539,0.05,3474224.1
+TRX00482,2025-12-08,C0093,Lampu,Rumah Tangga,Semarang,Website,4,938403,0.05,3565931.4
+TRX00586,2025-12-09,C0139,Mouse,Elektronik,Bandung,Marketplace,4,1595491,0.1,5743767.6
+TRX00869,2025-12-09,C0287,Blender,Rumah Tangga,Jakarta,Website,4,91139,0.05,346328.2
+TRX00307,2025-12-09,C0173,Blender,Rumah Tangga,Surabaya,Website,3,1777408,0.0,5332224.0
+TRX00604,2025-12-10,C0278,Raket,Olahraga,Bandung,Marketplace,4,1923233,0.05,7308285.4
+TRX00411,2025-12-10,C0067,Keyboard,Elektronik,Surabaya,Website,2,1072788,0.15,1823739.6
+TRX00203,2025-12-10,C0163,Headphone,Elektronik,Surabaya,Mobile App,2,213038,0.15,362164.6
+TRX00834,2025-12-10,C0120,Raket,Olahraga,Jakarta,Website,2,724932,0.0,1449864.0
+TRX00538,2025-12-11,C0295,Kaos,Fashion,Jakarta,Website,2,748876,0.1,1347976.8
+TRX00250,2025-12-11,C0289,Bola,Olahraga,Jakarta,Marketplace,3,538011,0.15,1371928.05
+TRX00293,2025-12-11,C0130,Kipas,Rumah Tangga,Surabaya,Mobile App,2,2146594,0.05,4078528.6
+TRX00610,2025-12-11,C0224,Raket,Olahraga,Yogyakarta,Website,4,1288822,0.1,4639759.2
+TRX00145,2025-12-13,C0017,Jaket,Fashion,Surabaya,Marketplace,3,1224737,0.05,3490500.45
+TRX00691,2025-12-14,C0047,Tas,Fashion,Semarang,Website,1,478638,0.0,478638.0
+TRX00081,2025-12-14,C0190,Lampu,Rumah Tangga,Jakarta,Marketplace,1,355062,0.1,319555.8
+TRX00023,2025-12-14,C0231,Sepatu,Fashion,Jakarta,Website,2,592335,0.1,1066203.0
+TRX00387,2025-12-14,C0028,Mouse,Elektronik,Semarang,Mobile App,3,603091,0.1,1628345.7
+TRX00532,2025-12-14,C0273,Lampu,Rumah Tangga,Surabaya,Website,3,1188585,0.15,3030891.75
+TRX00645,2025-12-15,C0197,Monitor,Elektronik,Jakarta,Marketplace,1,1643786,0.05,1561596.7
+TRX00127,2025-12-15,C0267,Monitor,Elektronik,Jakarta,Website,4,1142501,0.15,3884503.4
+TRX00488,2025-12-15,C0181,Kaos,Fashion,Surabaya,Mobile App,1,1938529,0.15,1647749.65
+TRX00939,2025-12-15,C0072,Bola,Olahraga,Yogyakarta,Website,4,790686,0.0,3162744.0
+TRX00108,2025-12-16,C0107,Lampu,Rumah Tangga,Yogyakarta,Website,3,1272869,0.15,3245815.95
+TRX00263,2025-12-16,C0263,Headphone,Elektronik,Semarang,Mobile App,2,2039251,0.0,4078502.0
+TRX00638,2025-12-17,C0140,Monitor,Elektronik,Semarang,Marketplace,3,327785,0.05,934187.25
+TRX00954,2025-12-17,C0013,Bola,Olahraga,Surabaya,Website,4,238674,0.1,859226.4
+TRX00481,2025-12-18,C0094,Rak,Rumah Tangga,Jakarta,Marketplace,2,2363356,0.15,4017705.2
+TRX00798,2025-12-18,C0189,Raket,Olahraga,Semarang,Website,1,923420,0.05,877249.0
+TRX00689,2025-12-18,C0144,Jaket,Fashion,Yogyakarta,Marketplace,4,937099,0.0,3748396.0
+TRX00867,2025-12-18,C0298,Tas,Fashion,Surabaya,Mobile App,1,708139,0.15,601918.15
+TRX00221,2025-12-19,C0002,Tas,Fashion,Jakarta,Website,2,72431,0.15,123132.7
+TRX00724,2025-12-19,C0164,Lampu,Rumah Tangga,Surabaya,Mobile App,2,1509096,0.0,3018192.0
+TRX00934,2025-12-19,C0057,Headphone,Elektronik,Yogyakarta,Marketplace,1,1368155,0.15,1162931.75
+TRX00130,2025-12-19,C0023,Matras,Olahraga,Jakarta,Website,3,1138287,0.0,3414861.0
+TRX00392,2025-12-19,C0090,Kaos,Fashion,Yogyakarta,Website,4,1419277,0.1,5109397.2
+TRX00810,2025-12-20,C0196,Mouse,Elektronik,Surabaya,Marketplace,2,673090,0.05,1278871.0
+TRX00324,2025-12-20,C0010,Botol Minum,Olahraga,Yogyakarta,Mobile App,4,596015,0.05,2264857.0
+TRX00054,2025-12-21,C0144,Monitor,Elektronik,Yogyakarta,Mobile App,2,499395,0.1,898911.0
+TRX00658,2025-12-21,C0288,Headphone,Elektronik,Semarang,Website,2,1998010,0.0,3996020.0
+TRX00109,2025-12-21,C0253,Tas,Fashion,Semarang,Marketplace,4,2357328,0.0,9429312.0
+TRX00584,2025-12-21,C0003,Botol Minum,Olahraga,Yogyakarta,Website,4,932894,0.1,3358418.4
+TRX00477,2025-12-21,C0252,Botol Minum,Olahraga,Surabaya,Mobile App,4,2175480,0.15,7396632.0
+TRX00682,2025-12-22,C0030,Botol Minum,Olahraga,Yogyakarta,Marketplace,1,1753057,0.05,1665404.15
+TRX00528,2025-12-22,C0098,Rak,Rumah Tangga,Jakarta,Website,4,2129610,0.05,8092518.0
+TRX00061,2025-12-23,C0023,Bola,Olahraga,Bandung,Mobile App,2,1554544,0.05,2953633.6
+TRX00383,2025-12-23,C0172,Lampu,Rumah Tangga,Jakarta,Website,4,755860,0.15,2569924.0
+TRX00403,2025-12-23,C0213,Mouse,Elektronik,Jakarta,Marketplace,3,270972,0.05,772270.2
+TRX00193,2025-12-23,C0098,Lampu,Rumah Tangga,Surabaya,Website,4,765080,0.05,2907304.0
+TRX00504,2025-12-23,C0102,Botol Minum,Olahraga,Jakarta,Website,1,1439678,0.1,1295710.2
+TRX00537,2025-12-24,C0091,Monitor,Elektronik,Surabaya,Mobile App,3,422397,0.05,1203831.45
+TRX00435,2025-12-24,C0075,Jaket,Fashion,Surabaya,Marketplace,4,1409231,0.05,5355077.8
+TRX00600,2025-12-24,C0216,Matras,Olahraga,Bandung,Marketplace,4,1517130,0.05,5765094.0
+TRX00470,2025-12-26,C0068,Lampu,Rumah Tangga,Semarang,Marketplace,1,2104410,0.0,2104410.0
+TRX00046,2025-12-26,C0174,Keyboard,Elektronik,Bandung,Marketplace,2,2039173,0.1,3670511.4
+TRX00636,2025-12-26,C0010,Jaket,Fashion,Surabaya,Marketplace,2,2066328,0.15,3512757.6
+TRX00784,2025-12-27,C0015,Sepatu,Fashion,Jakarta,Marketplace,4,840671,0.15,2858281.4
+TRX00453,2025-12-27,C0013,Rak,Rumah Tangga,Bandung,Website,3,2382621,0.15,6075683.55
+TRX00251,2025-12-27,C0090,Rak,Rumah Tangga,Semarang,Mobile App,4,1380228,0.0,5520912.0
+TRX00862,2025-12-28,C0253,Botol Minum,Olahraga,Bandung,Website,4,1038167,0.0,4152668.0
+TRX00469,2025-12-28,C0026,Headphone,Elektronik,Jakarta,Mobile App,4,227241,0.1,818067.6
+TRX00808,2025-12-28,C0056,Tas,Fashion,Jakarta,Website,3,972401,0.05,2771342.85
+TRX00199,2025-12-29,C0045,Kipas,Rumah Tangga,Jakarta,Website,1,1097343,0.0,1097343.0
+TRX00180,2025-12-30,C0039,Sepatu,Fashion,Jakarta,Website,2,184055,0.1,331299.0
+TRX00560,2025-12-30,C0118,Headphone,Elektronik,Jakarta,Marketplace,4,682405,0.0,2729620.0
+TRX00713,2025-12-30,C0204,Mouse,Elektronik,Semarang,Website,3,1014795,0.0,3044385.0
+TRX00623,2025-12-30,C0053,Raket,Olahraga,Semarang,Mobile App,4,1980440,0.05,7525672.0
+TRX00675,2025-12-30,C0239,Blender,Rumah Tangga,Bandung,Website,2,2055647,0.0,4111294.0
+TRX00497,2025-12-31,C0069,Lampu,Rumah Tangga,Yogyakarta,Mobile App,4,1105991,0.1,3981567.6
+TRX00416,2025-12-31,C0042,Headphone,Elektronik,Bandung,Website,1,52352,0.05,49734.4
+TRX00837,2025-12-31,C0274,Sepatu,Fashion,Bandung,Website,4,657132,0.05,2497101.6
+TRX00958,2025-12-31,C0037,Keyboard,Elektronik,Jakarta,Website,4,336287,0.15,1143375.8
