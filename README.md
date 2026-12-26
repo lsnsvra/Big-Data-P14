@@ -1,20 +1,19 @@
 # Sales Intelligence Dashboard
 
-Dashboard analisis penjualan interaktif berbasis web yang dibangun menggunakan **Python**, **Pandas**, **Plotly**, dan **Streamlit** untuk memenuhi tugas **Praktikum Big Data – Pertemuan 14 (Visualisasi Informasi Data Raya Interaktif)**.
-
-**Disusun oleh:** Lusiana Savara (`312410480`)\
-**Program Studi:** Teknik Informatika – Mata Kuliah Big Data
+Dashboard analisis penjualan interaktif berbasis web yang dibangun menggunakan **Python**, **Pandas**, **Plotly**, dan **Streamlit**. Aplikasi ini dirancang untuk memudahkan pemantauan kinerja penjualan, eksplorasi pola bisnis, dan penelusuran detail transaksi secara dinamis.
 
 ---
 
 ## Fitur Utama
 
-1. **Top Navigation & 3 Halaman Terstruktur:**
-   * **Overview:** Ringkasan KPI dalam grid 3 kolom, grafik tren pendapatan bulanan, kontribusi kategori, wilayah, kanal penjualan, serta *business insights* otomatis.
-   * **Analytics:** Perbandingan performa kategori, wilayah, dan kanal secara mendalam, dilengkapi *drill-down* produk per kategori dan tabel peringkat (*product ranking*).
-   * **Transactions:** Fitur pencarian transaksi (*transaction ID*, pelanggan, produk, kategori, wilayah), ringkasan hasil pencarian, tabel detail transaksi, dan tombol unduh CSV.
+1. **Navigasi 3 Halaman Terstruktur:**
+   * **Overview:** Ringkasan KPI utama dalam grid 3 kolom (*Total Revenue*, *Total Transactions*, *Unique Customers*, *Average Transaction*, *Units Sold*, dan *Highest Transaction*), grafik tren pendapatan bulanan, kontribusi kategori, wilayah, kanal penjualan, serta *business insights* otomatis.
+   * **Analytics:** Perbandingan performa kategori, wilayah, dan kanal secara mendalam, dilengkapi *drill-down* produk per kategori dan tabel peringkat produk (*product ranking*).
+   * **Transactions:** Fitur pencarian transaksi (*transaction ID*, pelanggan, produk, kategori, wilayah, kanal), ringkasan hasil pencarian, tabel detail transaksi, dan tombol unduh data hasil filter dalam format CSV.
 2. **Filter Interaktif di Sidebar:** Menyaring data secara dinamis berdasarkan rentang tanggal, kategori produk, wilayah, dan kanal penjualan.
-3. **Unggah Dataset Mandiri:** Mendukung unggahan file CSV kustom langsung dari sidebar selama memiliki struktur kolom yang sesuai.
+3. **Fleksibilitas Sumber Data:**
+   * Menggunakan **dataset bawaan** yang tersimpan di `data/transaksi_penjualan.csv`.
+   * Mendukung **unggah file CSV mandiri** (*file uploader*) langsung dari sidebar selama mengikuti struktur kolom yang dibutuhkan.
 4. **Tema Hijau Sage & Light Mode Terintegrasi:** Menggunakan konfigurasi resmi `.streamlit/config.toml` dan custom CSS agar kontras teks, input, dan grafik tetap konsisten dan nyaman dibaca.
 
 ---
@@ -26,7 +25,7 @@ bigdata_dashboard/
 ├── .streamlit/
 │   └── config.toml                # Konfigurasi tema Light & palet Hijau Sage (#426B50)
 ├── data/
-│   └── transaksi_penjualan.csv    # Dataset sintetis (500 transaksi tahun 2025)
+│   └── transaksi_penjualan.csv    # Dataset default (opsional / bisa diganti)
 ├── app.py                         # Kode utama dashboard Streamlit (Sales Intelligence)
 ├── generate_data.py               # Skrip pembangkit dataset sintetis CSV
 ├── requirements.txt               # Daftar pustaka Python yang dibutuhkan
@@ -35,23 +34,23 @@ bigdata_dashboard/
 
 ---
 
-## Ringkasan Dataset (`transaksi_penjualan_500.csv`)
+## Format Dataset (CSV)
 
-Dataset bersifat sintetis untuk keperluan pembelajaran dengan periode **1 Januari 2025 – 31 Desember 2025** (`500` baris transaksi).
+Dashboard ini dapat membaca **dataset bawaan** maupun **dataset CSV unggahan sendiri**, selama memiliki kolom wajib berikut:
 
 | Kolom | Tipe Data | Keterangan |
 | :--- | :--- | :--- |
-| `transaction_id` | `string` | ID unik transaksi (`TRX00001` – `TRX00500`) |
-| `tanggal` | `datetime` | Tanggal transaksi (`YYYY-MM-DD`) |
-| `customer_id` | `string` | ID pelanggan (`C0001` – `C0200`) |
+| `transaction_id` | `string` | ID unik transaksi |
+| `tanggal` | `date / datetime` | Tanggal transaksi (disarankan format `YYYY-MM-DD`) |
+| `customer_id` | `string` | ID pelanggan |
 | `produk` | `string` | Nama produk yang dibeli |
-| `kategori` | `string` | Kelompok produk (*Elektronik, Fashion, Rumah Tangga, Olahraga*) |
-| `wilayah` | `string` | Kota transaksi (*Jakarta, Bandung, Surabaya, Semarang, Yogyakarta*) |
-| `kanal` | `string` | Saluran penjualan (*Website, Mobile App, Marketplace*) |
-| `jumlah` | `integer` | Jumlah unit terjual (1–4 unit) |
-| `harga_satuan` | `integer` | Harga per unit dalam Rupiah (Rp50.000 – Rp2.500.000) |
-| `diskon` | `float` | Persentase diskon (`0.0`, `0.05`, `0.10`, `0.15`) |
-| `total_penjualan` | `float` | Nilai akhir transaksi setelah diskon dalam Rupiah |
+| `kategori` | `string` | Kelompok atau kategori produk |
+| `wilayah` | `string` | Kota atau wilayah transaksi |
+| `kanal` | `string` | Saluran penjualan (misalnya *Website, Mobile App, Marketplace*) |
+| `jumlah` | `integer` | Jumlah unit yang terjual |
+| `harga_satuan` | `numeric` | Harga per unit dalam Rupiah |
+| `diskon` | `float` | Persentase diskon dalam bentuk desimal (misalnya `0.10` untuk 10%) |
+| `total_penjualan` | `numeric` | Nilai akhir transaksi setelah diskon dalam Rupiah |
 
 ---
 
@@ -59,7 +58,7 @@ Dataset bersifat sintetis untuk keperluan pembelajaran dengan periode **1 Januar
 
 ### 1. Persiapan Lingkungan
 
-Pastikan Python 3.9 atau lebih baru sudah terinstal. Buka terminal di dalam folder `bigdata_dashboard/`, lalu buat dan aktifkan *virtual environment*:
+Pastikan Python 3.9 atau lebih baru sudah terinstal. Buka terminal di dalam folder proyek, lalu buat dan aktifkan *virtual environment*:
 
 ```bash
 # Membuat virtual environment
@@ -78,15 +77,18 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-*(Jika terjadi error SSL/proxy pada jaringan tertentu, gunakan: `pip install --trusted-host pypi.org --trusted-host files.pythonhosted.org -r requirements.txt`)*
+*(Jika terjadi kendala SSL/proxy pada jaringan tertentu, gunakan: `pip install --trusted-host pypi.org --trusted-host files.pythonhosted.org -r requirements.txt`)*
 
 ### 3. Menyiapkan Dataset (Opsional)
 
-Jika file `data/transaksi_penjualan.csv` belum tersedia atau ingin dibuat ulang:
+Anda memiliki dua opsi sumber data:
 
-```bash
-python generate_data.py
-```
+* **Gunakan dataset bawaan:** Pastikan file `data/transaksi_penjualan.csv` sudah tersedia. Jika belum ada, buat dataset contoh dengan menjalankan:
+
+  ```bash
+  python generate_data.py
+  ```
+* **Gunakan dataset sendiri:** Anda dapat langsung menjalankan dashboard tanpa mengubah file lokal, lalu mengunggah file CSV melalui menu **Data source → Upload dataset CSV** di sidebar.
 
 ### 4. Menjalankan Dashboard
 
@@ -112,18 +114,7 @@ font = "sans serif"
 
 ---
 
-## Ringkasan Pengujian & KPI Utama (Dataset 500 Transaksi)
+## Catatan Penggunaan
 
-* **Total Revenue:** Rp 1.508.201.880
-* **Total Transactions:** 500
-* **Unique Customers:** 187
-* **Average Transaction:** Rp 3.016.404
-* **Units Sold:** 1.267 unit
-* **Highest Transaction:** Rp 9.950.744 (`TRX00206` – 25 Februari 2025)
-* **Top Performers:** Kategori **Olahraga**, Wilayah **Yogyakarta**, Kanal **Mobile App**, Produk **Raket**.
-
----
-
-## Catatan Keterbatasan
-
-Dataset yang digunakan bersifat sintetis dan tidak memuat data biaya pokok penjualan (HPP), margin keuntungan, stok barang, maupun biaya kampanye promosi, sehingga analisis hanya difokuskan pada indikator pendapatan kotor (*revenue*).
+* Seluruh KPI, grafik, dan tabel akan otomatis mengikuti dataset aktif dan kombinasi filter yang dipilih.
+* Jika dataset tidak memuat informasi biaya pokok penjualan (HPP), margin keuntungan, atau stok barang, analisis akan difokuskan pada indikator pendapatan kotor (*revenue*).
